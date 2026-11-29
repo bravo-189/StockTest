@@ -2,7 +2,7 @@
   "metadata": {
     "schemaVersion": "1.0",
     "sourceStatus": "loaded",
-    "fetchedAt": "2026-11-29T02:59:27Z",
+    "fetchedAt": "2026-11-29T13:14:39Z",
     "latestDate": "2026-11-28",
     "requiredCount": 76,
     "loadedCount": 76,
@@ -153,7 +153,7 @@
     },
     "dailyRefreshDate": "2026-11-27",
     "dailyRefreshAt": "2026-11-28T12:53:20Z",
-    "btcRefreshAt": "2026-11-29T02:59:27Z",
+    "btcRefreshAt": "2026-11-29T13:14:39Z",
     "btcLatestDate": "2026-11-29",
     "btcIntraday": {
       "requested": [
@@ -75489,16 +75489,16 @@
         {
           "date": "2026-11-29",
           "open": 59373.34,
-          "high": 59407.33,
-          "low": 59126.73,
-          "close": 59360.0,
-          "volume": 512.46159
+          "high": 59647.05,
+          "low": 58237.0,
+          "close": 58906.19,
+          "volume": 7866.2786
         }
       ],
       "latest": {
         "date": "2026-11-29",
-        "close": 59360.0,
-        "change": -0.0225
+        "close": 58906.19,
+        "change": -0.7868
       },
       "latestDate": "2026-11-29",
       "kind": "crypto",
@@ -75523,10 +75523,65 @@
           "date": "2026-11-29",
           "time": "02:00",
           "open": 59247.64,
-          "high": 59407.33,
+          "high": 59433.56,
           "low": 59234.17,
-          "close": 59360.0,
-          "volume": 205.07116,
+          "close": 59293.03,
+          "volume": 373.43799,
+          "status": "complete"
+        },
+        {
+          "timestamp": "2026-11-29T04:00:00Z",
+          "date": "2026-11-29",
+          "time": "04:00",
+          "open": 59293.03,
+          "high": 59626.56,
+          "low": 59263.24,
+          "close": 59576.82,
+          "volume": 553.89985,
+          "status": "complete"
+        },
+        {
+          "timestamp": "2026-11-29T06:00:00Z",
+          "date": "2026-11-29",
+          "time": "06:00",
+          "open": 59576.81,
+          "high": 59647.05,
+          "low": 59339.17,
+          "close": 59381.12,
+          "volume": 1336.01054,
+          "status": "complete"
+        },
+        {
+          "timestamp": "2026-11-29T08:00:00Z",
+          "date": "2026-11-29",
+          "time": "08:00",
+          "open": 59381.11,
+          "high": 59381.11,
+          "low": 58440.28,
+          "close": 58644.56,
+          "volume": 2554.5444,
+          "status": "complete"
+        },
+        {
+          "timestamp": "2026-11-29T10:00:00Z",
+          "date": "2026-11-29",
+          "time": "10:00",
+          "open": 58644.55,
+          "high": 59206.81,
+          "low": 58237.0,
+          "close": 59092.23,
+          "volume": 1700.4917,
+          "status": "complete"
+        },
+        {
+          "timestamp": "2026-11-29T12:00:00Z",
+          "date": "2026-11-29",
+          "time": "12:00",
+          "open": 59092.23,
+          "high": 59173.64,
+          "low": 58700.02,
+          "close": 58906.19,
+          "volume": 1040.60341,
           "status": "incomplete"
         }
       ],
