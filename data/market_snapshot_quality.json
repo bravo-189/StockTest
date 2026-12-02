@@ -10,8 +10,8 @@
   },
   "providerDateRanges": {
     "crypto-24x7": {
-      "earliest": "2026-09-03",
-      "latest": "2026-12-01",
+      "earliest": "2026-09-04",
+      "latest": "2026-12-02",
       "instrumentCount": 1
     },
     "us-equity": {
@@ -21,6 +21,14 @@
     }
   },
   "intraday": {
+    "BTC": {
+      "interval": "2h",
+      "latestDate": "2026-12-02",
+      "barCount": 3,
+      "firstTimestamp": "2026-12-02T00:00:00Z",
+      "lastTimestamp": "2026-12-02T04:00:00Z",
+      "incompleteCount": 1
+    },
     "SPX": {
       "interval": "5m",
       "latestDate": "2026-11-30",
@@ -52,21 +60,13 @@
       "firstTimestamp": "2026-11-30T14:30:00Z",
       "lastTimestamp": "2026-11-30T21:00:00Z",
       "incompleteCount": 0
-    },
-    "BTC": {
-      "interval": "2h",
-      "latestDate": "2026-12-01",
-      "barCount": 4,
-      "firstTimestamp": "2026-12-01T00:00:00Z",
-      "lastTimestamp": "2026-12-01T06:00:00Z",
-      "incompleteCount": 1
     }
   },
   "notes": [
     {
       "check": "calendar_note",
       "severity": "info",
-      "evidence": "crypto-24x7: 2026-09-03 → 2026-12-01 | us-equity: 2024-12-02 → 2026-11-30",
+      "evidence": "crypto-24x7: 2026-09-04 → 2026-12-02 | us-equity: 2024-12-02 → 2026-11-30",
       "message": "不同交易日历是预期差异；跨资产比较使用共同观察日，不补造缺失 K 线。"
     }
   ],
