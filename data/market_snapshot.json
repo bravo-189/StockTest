@@ -2,7 +2,7 @@
   "metadata": {
     "schemaVersion": "1.0",
     "sourceStatus": "loaded",
-    "fetchedAt": "2026-12-02T05:41:29Z",
+    "fetchedAt": "2026-12-02T21:34:07Z",
     "latestDate": "2026-12-02",
     "requiredCount": 76,
     "loadedCount": 76,
@@ -523,7 +523,23 @@
       "JETS",
       "IHI",
       "IPAY"
-    ]
+    ],
+    "btcRefreshAt": "2026-12-02T21:34:07Z",
+    "btcLatestDate": "2026-12-02",
+    "btcIntraday": {
+      "requested": [
+        "SPX",
+        "NDX",
+        "DJI",
+        "RUT",
+        "BTC"
+      ],
+      "loaded": [
+        "BTC"
+      ],
+      "missing": [],
+      "sourceStatus": "loaded"
+    }
   },
   "sources": {
     "equities": {
@@ -1327,16 +1343,16 @@
         {
           "date": "2026-12-02",
           "open": 59696.32,
-          "high": 60301.43,
-          "low": 59501.23,
-          "close": 60019.32,
-          "volume": 4128.80357
+          "high": 60751.05,
+          "low": 59224.27,
+          "close": 59299.91,
+          "volume": 16266.9754
         }
       ],
       "latest": {
         "date": "2026-12-02",
-        "close": 60019.32,
-        "change": 0.5411
+        "close": 59299.91,
+        "change": -0.664
       },
       "latestDate": "2026-12-02",
       "kind": "crypto",
@@ -1373,9 +1389,97 @@
           "time": "04:00",
           "open": 59860.18,
           "high": 60301.43,
-          "low": 59824.0,
-          "close": 60055.87,
-          "volume": 1154.23599,
+          "low": 59808.22,
+          "close": 59921.15,
+          "volume": 1300.29209,
+          "status": "complete"
+        },
+        {
+          "timestamp": "2026-12-02T06:00:00Z",
+          "date": "2026-12-02",
+          "time": "06:00",
+          "open": 59921.15,
+          "high": 60249.33,
+          "low": 59679.06,
+          "close": 60190.0,
+          "volume": 1137.52823,
+          "status": "complete"
+        },
+        {
+          "timestamp": "2026-12-02T08:00:00Z",
+          "date": "2026-12-02",
+          "time": "08:00",
+          "open": 60190.0,
+          "high": 60751.05,
+          "low": 59648.42,
+          "close": 59709.73,
+          "volume": 1569.36798,
+          "status": "complete"
+        },
+        {
+          "timestamp": "2026-12-02T10:00:00Z",
+          "date": "2026-12-02",
+          "time": "10:00",
+          "open": 59709.72,
+          "high": 60104.55,
+          "low": 59585.53,
+          "close": 60026.04,
+          "volume": 1358.45968,
+          "status": "complete"
+        },
+        {
+          "timestamp": "2026-12-02T12:00:00Z",
+          "date": "2026-12-02",
+          "time": "12:00",
+          "open": 60026.04,
+          "high": 60155.99,
+          "low": 59780.0,
+          "close": 59846.77,
+          "volume": 1769.46966,
+          "status": "complete"
+        },
+        {
+          "timestamp": "2026-12-02T14:00:00Z",
+          "date": "2026-12-02",
+          "time": "14:00",
+          "open": 59846.78,
+          "high": 59927.16,
+          "low": 59224.27,
+          "close": 59707.26,
+          "volume": 2664.47882,
+          "status": "complete"
+        },
+        {
+          "timestamp": "2026-12-02T16:00:00Z",
+          "date": "2026-12-02",
+          "time": "16:00",
+          "open": 59707.25,
+          "high": 60199.28,
+          "low": 59366.22,
+          "close": 59565.89,
+          "volume": 1671.16078,
+          "status": "complete"
+        },
+        {
+          "timestamp": "2026-12-02T18:00:00Z",
+          "date": "2026-12-02",
+          "time": "18:00",
+          "open": 59565.89,
+          "high": 59851.86,
+          "low": 59343.49,
+          "close": 59804.01,
+          "volume": 881.01134,
+          "status": "complete"
+        },
+        {
+          "timestamp": "2026-12-02T20:00:00Z",
+          "date": "2026-12-02",
+          "time": "20:00",
+          "open": 59804.0,
+          "high": 59854.59,
+          "low": 59290.51,
+          "close": 59299.91,
+          "volume": 932.94106,
           "status": "incomplete"
         }
       ],
