@@ -2,7 +2,7 @@
   "metadata": {
     "schemaVersion": "1.0",
     "sourceStatus": "loaded",
-    "fetchedAt": "2026-12-03T06:59:30Z",
+    "fetchedAt": "2026-12-04T00:56:32Z",
     "latestDate": "2026-12-03",
     "requiredCount": 76,
     "loadedCount": 76,
@@ -150,6 +150,22 @@
         "IHI",
         "IPAY"
       ]
+    },
+    "btcRefreshAt": "2026-12-04T00:56:32Z",
+    "btcLatestDate": "2026-12-04",
+    "btcIntraday": {
+      "requested": [
+        "SPX",
+        "NDX",
+        "DJI",
+        "RUT",
+        "BTC"
+      ],
+      "loaded": [
+        "BTC"
+      ],
+      "missing": [],
+      "sourceStatus": "loaded"
     }
   },
   "sources": {
@@ -76485,14 +76501,6 @@
       "providerUrl": "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&interval=1d&limit=90",
       "bars": [
         {
-          "date": "2026-09-05",
-          "open": 79660.77,
-          "high": 80200.0,
-          "low": 79442.0,
-          "close": 79831.75,
-          "volume": 9117.2402
-        },
-        {
           "date": "2026-09-06",
           "open": 79831.75,
           "high": 80559.99,
@@ -77200,17 +77208,25 @@
           "date": "2026-12-03",
           "open": 58934.83,
           "high": 59639.82,
-          "low": 56073.0,
-          "close": 57011.99,
-          "volume": 16417.71377
+          "low": 50855.0,
+          "close": 52853.16,
+          "volume": 126859.15286
+        },
+        {
+          "date": "2026-12-04",
+          "open": 52853.16,
+          "high": 53506.52,
+          "low": 52585.77,
+          "close": 52805.48,
+          "volume": 2884.87142
         }
       ],
       "latest": {
-        "date": "2026-12-03",
-        "close": 57011.99,
-        "change": -3.2627
+        "date": "2026-12-04",
+        "close": 52805.48,
+        "change": -0.0902
       },
-      "latestDate": "2026-12-03",
+      "latestDate": "2026-12-04",
       "kind": "crypto",
       "querySymbol": "BTCUSDT",
       "calendar": "crypto-24x7",
@@ -77218,47 +77234,14 @@
       "trend150": "数据不足",
       "intradayBars": [
         {
-          "timestamp": "2026-12-03T00:00:00Z",
-          "date": "2026-12-03",
+          "timestamp": "2026-12-04T00:00:00Z",
+          "date": "2026-12-04",
           "time": "00:00",
-          "open": 58934.83,
-          "high": 59610.61,
-          "low": 58934.83,
-          "close": 59526.1,
-          "volume": 2174.92725,
-          "status": "complete"
-        },
-        {
-          "timestamp": "2026-12-03T02:00:00Z",
-          "date": "2026-12-03",
-          "time": "02:00",
-          "open": 59526.1,
-          "high": 59639.82,
-          "low": 59264.97,
-          "close": 59379.71,
-          "volume": 1101.6723,
-          "status": "complete"
-        },
-        {
-          "timestamp": "2026-12-03T04:00:00Z",
-          "date": "2026-12-03",
-          "time": "04:00",
-          "open": 59379.72,
-          "high": 59457.15,
-          "low": 56822.0,
-          "close": 56836.31,
-          "volume": 7010.60775,
-          "status": "complete"
-        },
-        {
-          "timestamp": "2026-12-03T06:00:00Z",
-          "date": "2026-12-03",
-          "time": "06:00",
-          "open": 56836.3,
-          "high": 57633.1,
-          "low": 56073.0,
-          "close": 57027.29,
-          "volume": 6131.77746,
+          "open": 52853.16,
+          "high": 53506.52,
+          "low": 52585.77,
+          "close": 52802.78,
+          "volume": 2886.76335,
           "status": "incomplete"
         }
       ],
@@ -77267,11 +77250,7 @@
         "providerUrl": "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&interval=2h&limit=42",
         "interval": "2h",
         "timezone": "UTC",
-        "latestDate": "2026-12-03"
-      },
-      "relativeStrengthRating": {
-        "sector": {},
-        "industry": {}
+        "latestDate": "2026-12-04"
       }
     },
     "COPX": {

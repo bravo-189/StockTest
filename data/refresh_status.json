@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0",
   "status": "ok",
-  "refreshMode": "daily-close",
-  "attemptedAt": "2026-12-03T06:59:30Z",
-  "lastCompletedAt": "2026-12-03T06:59:30Z",
+  "refreshMode": "btc-2hourly",
+  "attemptedAt": "2026-12-04T00:56:32Z",
+  "lastCompletedAt": "2026-12-04T00:56:32Z",
   "lastFullSuccessAt": "2026-12-03T06:59:30Z",
   "sources": {
     "market": {
