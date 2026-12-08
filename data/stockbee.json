@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "rowCount": 128,
-    "latestDate": "2026-12-04",
+    "rowCount": 127,
+    "latestDate": "2026-12-07",
     "sourceStatus": "loaded",
-    "fetchedAt": "2026-12-05T07:29:00Z",
+    "fetchedAt": "2026-12-08T04:57:43Z",
     "historyWindow": "6mo",
     "lookbackDays": 183
   },
@@ -122,22 +122,40 @@
   ],
   "rows": [
     {
+      "date": "2026-12-07",
+      "up": 134,
+      "down": 551,
+      "ratio5": 0.96,
+      "ratio10": 1.48,
+      "t2108": 37.77,
+      "sp500": 7222.66,
+      "up25Quarter": 993,
+      "down25Quarter": 1487,
+      "up25Month": 100,
+      "down25Month": 178,
+      "up50Month": 24,
+      "down50Month": 46,
+      "up13_34d": 1554,
+      "down13_34d": 1979,
+      "wordenUniverse": 6541
+    },
+    {
       "date": "2026-12-04",
-      "up": 158,
-      "down": 292,
-      "ratio5": 1.61,
+      "up": 159,
+      "down": 303,
+      "ratio5": 1.6,
       "ratio10": 1.17,
-      "t2108": 42.3,
-      "sp500": 7295.1,
+      "t2108": 42.39,
+      "sp500": 7297.07,
       "up25Quarter": 1130,
-      "down25Quarter": 1411,
+      "down25Quarter": 1410,
       "up25Month": 178,
-      "down25Month": 143,
+      "down25Month": 142,
       "up50Month": 39,
       "down50Month": 42,
       "up13_34d": 1844,
-      "down13_34d": 1772,
-      "wordenUniverse": 6547
+      "down13_34d": 1771,
+      "wordenUniverse": 6544
     },
     {
       "date": "2026-12-03",
@@ -2388,42 +2406,6 @@
       "up13_34d": 1456,
       "down13_34d": 1845,
       "wordenUniverse": 6474
-    },
-    {
-      "date": "2026-06-05",
-      "up": 81,
-      "down": 972,
-      "ratio5": 0.66,
-      "ratio10": 1.16,
-      "t2108": 40.45,
-      "sp500": 7383.74,
-      "up25Quarter": 1363,
-      "down25Quarter": 1087,
-      "up25Month": 131,
-      "down25Month": 143,
-      "up50Month": 38,
-      "down50Month": 27,
-      "up13_34d": 1419,
-      "down13_34d": 1897,
-      "wordenUniverse": 6467
-    },
-    {
-      "date": "2026-06-04",
-      "up": 397,
-      "down": 116,
-      "ratio5": 1.23,
-      "ratio10": 1.82,
-      "t2108": 44.89,
-      "sp500": 7584.31,
-      "up25Quarter": 1538,
-      "down25Quarter": 896,
-      "up25Month": 212,
-      "down25Month": 139,
-      "up50Month": 64,
-      "down50Month": 27,
-      "up13_34d": 1709,
-      "down13_34d": 1521,
-      "wordenUniverse": 6467
     }
   ]
 }
