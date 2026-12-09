@@ -1,11 +1,11 @@
 {
   "metadata": {
     "sourceStatus": "loaded",
-    "latestDate": "2026-12-07",
+    "latestDate": "2026-12-08",
     "rowCount": 50,
     "isStale": false,
     "ageDays": 1,
-    "fetchedAt": "2026-12-08T04:57:43Z",
+    "fetchedAt": "2026-12-09T04:43:00Z",
     "listName": "Stockbee 50",
     "classificationSource": "StockAnalysis company and ETF profiles",
     "classificationVerifiedCount": 50,
@@ -21,6 +21,38 @@
   "rows": [
     {
       "rank": 1,
+      "ticker": "RGTU",
+      "sector": "Equity",
+      "industry": "Trading--Leveraged Equity",
+      "classificationStatus": "verified",
+      "classificationSource": "StockAnalysis ETF profile"
+    },
+    {
+      "rank": 2,
+      "ticker": "RC",
+      "sector": "Real Estate",
+      "industry": "REIT - Mortgage",
+      "classificationStatus": "verified",
+      "classificationSource": "StockAnalysis company profile"
+    },
+    {
+      "rank": 3,
+      "ticker": "LABX",
+      "sector": "Equity",
+      "industry": "Trading--Leveraged Equity",
+      "classificationStatus": "verified",
+      "classificationSource": "StockAnalysis ETF profile"
+    },
+    {
+      "rank": 4,
+      "ticker": "CRDU",
+      "sector": "Equity",
+      "industry": "Trading--Leveraged Equity",
+      "classificationStatus": "verified",
+      "classificationSource": "StockAnalysis ETF profile"
+    },
+    {
+      "rank": 5,
       "ticker": "EZGO",
       "sector": "Consumer Discretionary",
       "industry": "Recreational Vehicles",
@@ -28,15 +60,7 @@
       "classificationSource": "StockAnalysis company profile"
     },
     {
-      "rank": 2,
-      "ticker": "LAES",
-      "sector": "Technology",
-      "industry": "Semiconductors",
-      "classificationStatus": "verified",
-      "classificationSource": "StockAnalysis company profile"
-    },
-    {
-      "rank": 3,
+      "rank": 6,
       "ticker": "SLGL",
       "sector": "Healthcare",
       "industry": "Biotechnology",
@@ -44,7 +68,7 @@
       "classificationSource": "StockAnalysis company profile"
     },
     {
-      "rank": 4,
+      "rank": 7,
       "ticker": "CCTG",
       "sector": "Industrials",
       "industry": "Electrical Equipment & Parts",
@@ -52,7 +76,7 @@
       "classificationSource": "StockAnalysis company profile"
     },
     {
-      "rank": 5,
+      "rank": 8,
       "ticker": "BNAI",
       "sector": "Technology",
       "industry": "Software - Infrastructure",
@@ -60,15 +84,7 @@
       "classificationSource": "StockAnalysis company profile"
     },
     {
-      "rank": 6,
-      "ticker": "SMMT",
-      "sector": "Healthcare",
-      "industry": "Biotechnology",
-      "classificationStatus": "verified",
-      "classificationSource": "StockAnalysis company profile"
-    },
-    {
-      "rank": 7,
+      "rank": 9,
       "ticker": "MSTZ",
       "sector": "Equity",
       "industry": "Trading--Inverse Equity",
@@ -76,7 +92,7 @@
       "classificationSource": "StockAnalysis ETF profile"
     },
     {
-      "rank": 8,
+      "rank": 10,
       "ticker": "SMST",
       "sector": "Real Estate",
       "industry": "REIT - Industrial",
@@ -84,63 +100,7 @@
       "classificationSource": "StockAnalysis company profile"
     },
     {
-      "rank": 9,
-      "ticker": "KXIN",
-      "sector": "Consumer Discretionary",
-      "industry": "Auto & Truck Dealerships",
-      "classificationStatus": "verified",
-      "classificationSource": "StockAnalysis company profile"
-    },
-    {
-      "rank": 10,
-      "ticker": "SBIT",
-      "sector": "Currency",
-      "industry": "Trading--Miscellaneous",
-      "classificationStatus": "verified",
-      "classificationSource": "StockAnalysis ETF profile"
-    },
-    {
       "rank": 11,
-      "ticker": "BTCZ",
-      "sector": "Currency",
-      "industry": "Trading--Miscellaneous",
-      "classificationStatus": "verified",
-      "classificationSource": "StockAnalysis ETF profile"
-    },
-    {
-      "rank": 12,
-      "ticker": "NUAI",
-      "sector": "Technology",
-      "industry": "Software - Infrastructure",
-      "classificationStatus": "verified",
-      "classificationSource": "StockAnalysis company profile"
-    },
-    {
-      "rank": 13,
-      "ticker": "SILC",
-      "sector": "Technology",
-      "industry": "Communication Equipment",
-      "classificationStatus": "verified",
-      "classificationSource": "StockAnalysis company profile"
-    },
-    {
-      "rank": 14,
-      "ticker": "EGG",
-      "sector": "Industrials",
-      "industry": "Consulting Services",
-      "classificationStatus": "verified",
-      "classificationSource": "StockAnalysis company profile"
-    },
-    {
-      "rank": 15,
-      "ticker": "BMNZ",
-      "sector": "Equity",
-      "industry": "Trading--Inverse Equity",
-      "classificationStatus": "verified",
-      "classificationSource": "StockAnalysis ETF profile"
-    },
-    {
-      "rank": 16,
       "ticker": "RBLU",
       "sector": "Equity",
       "industry": "Trading--Leveraged Equity",
@@ -148,7 +108,31 @@
       "classificationSource": "StockAnalysis ETF profile"
     },
     {
-      "rank": 17,
+      "rank": 12,
+      "ticker": "SBIT",
+      "sector": "Currency",
+      "industry": "Trading--Miscellaneous",
+      "classificationStatus": "verified",
+      "classificationSource": "StockAnalysis ETF profile"
+    },
+    {
+      "rank": 13,
+      "ticker": "BTCZ",
+      "sector": "Currency",
+      "industry": "Trading--Miscellaneous",
+      "classificationStatus": "verified",
+      "classificationSource": "StockAnalysis ETF profile"
+    },
+    {
+      "rank": 14,
+      "ticker": "PALU",
+      "sector": "Equity",
+      "industry": "Trading--Leveraged Equity",
+      "classificationStatus": "verified",
+      "classificationSource": "StockAnalysis ETF profile"
+    },
+    {
+      "rank": 15,
       "ticker": "MOD",
       "sector": "Industrials",
       "industry": "Building Products & Equipment",
@@ -156,42 +140,58 @@
       "classificationSource": "StockAnalysis company profile"
     },
     {
-      "rank": 18,
-      "ticker": "CTY",
+      "rank": 16,
+      "ticker": "TRXB",
       "sector": "Healthcare",
       "industry": "Biotechnology",
       "classificationStatus": "verified",
       "classificationSource": "StockAnalysis company profile"
     },
     {
+      "rank": 17,
+      "ticker": "SMMT",
+      "sector": "Healthcare",
+      "industry": "Biotechnology",
+      "classificationStatus": "verified",
+      "classificationSource": "StockAnalysis company profile"
+    },
+    {
+      "rank": 18,
+      "ticker": "BMNZ",
+      "sector": "Equity",
+      "industry": "Trading--Inverse Equity",
+      "classificationStatus": "verified",
+      "classificationSource": "StockAnalysis ETF profile"
+    },
+    {
       "rank": 19,
-      "ticker": "WQEY",
+      "ticker": "NUAI",
       "sector": "Technology",
-      "industry": "Software - Application",
+      "industry": "Software - Infrastructure",
       "classificationStatus": "verified",
       "classificationSource": "StockAnalysis company profile"
     },
     {
       "rank": 20,
-      "ticker": "CBIO",
-      "sector": "Healthcare",
-      "industry": "Biotechnology",
+      "ticker": "EGG",
+      "sector": "Industrials",
+      "industry": "Consulting Services",
       "classificationStatus": "verified",
       "classificationSource": "StockAnalysis company profile"
     },
     {
       "rank": 21,
-      "ticker": "BGIN",
-      "sector": "Technology",
-      "industry": "Computer Hardware",
+      "ticker": "KXIN",
+      "sector": "Consumer Discretionary",
+      "industry": "Auto & Truck Dealerships",
       "classificationStatus": "verified",
       "classificationSource": "StockAnalysis company profile"
     },
     {
       "rank": 22,
-      "ticker": "CARL",
-      "sector": "Healthcare",
-      "industry": "Health Information Services",
+      "ticker": "NTSK",
+      "sector": "Technology",
+      "industry": "Software - Infrastructure",
       "classificationStatus": "verified",
       "classificationSource": "StockAnalysis company profile"
     },
@@ -205,15 +205,15 @@
     },
     {
       "rank": 24,
-      "ticker": "TRXB",
-      "sector": "Healthcare",
-      "industry": "Biotechnology",
+      "ticker": "SILC",
+      "sector": "Technology",
+      "industry": "Communication Equipment",
       "classificationStatus": "verified",
       "classificationSource": "StockAnalysis company profile"
     },
     {
       "rank": 25,
-      "ticker": "SLS",
+      "ticker": "CTY",
       "sector": "Healthcare",
       "industry": "Biotechnology",
       "classificationStatus": "verified",
@@ -221,9 +221,9 @@
     },
     {
       "rank": 26,
-      "ticker": "NTSK",
+      "ticker": "BGIN",
       "sector": "Technology",
-      "industry": "Software - Infrastructure",
+      "industry": "Computer Hardware",
       "classificationStatus": "verified",
       "classificationSource": "StockAnalysis company profile"
     },
@@ -237,41 +237,41 @@
     },
     {
       "rank": 28,
-      "ticker": "ARQQ",
+      "ticker": "CARL",
+      "sector": "Healthcare",
+      "industry": "Health Information Services",
+      "classificationStatus": "verified",
+      "classificationSource": "StockAnalysis company profile"
+    },
+    {
+      "rank": 29,
+      "ticker": "S",
       "sector": "Technology",
       "industry": "Software - Infrastructure",
       "classificationStatus": "verified",
       "classificationSource": "StockAnalysis company profile"
     },
     {
-      "rank": 29,
-      "ticker": "DRUG",
-      "sector": "Healthcare",
-      "industry": "Biotechnology",
-      "classificationStatus": "verified",
-      "classificationSource": "StockAnalysis company profile"
-    },
-    {
       "rank": 30,
-      "ticker": "MOBI",
-      "sector": "Healthcare",
-      "industry": "Medical Devices",
+      "ticker": "FIRY",
+      "sector": "Communication Services",
+      "industry": "Electronic Gaming & Multimedia",
       "classificationStatus": "verified",
       "classificationSource": "StockAnalysis company profile"
     },
     {
       "rank": 31,
-      "ticker": "CRCD",
-      "sector": "Equity",
-      "industry": "Trading--Inverse Equity",
+      "ticker": "FTNT",
+      "sector": "Technology",
+      "industry": "Software - Infrastructure",
       "classificationStatus": "verified",
-      "classificationSource": "StockAnalysis ETF profile"
+      "classificationSource": "StockAnalysis company profile"
     },
     {
       "rank": 32,
-      "ticker": "MAAS",
-      "sector": "Technology",
-      "industry": "Information Technology Services",
+      "ticker": "CBIO",
+      "sector": "Healthcare",
+      "industry": "Biotechnology",
       "classificationStatus": "verified",
       "classificationSource": "StockAnalysis company profile"
     },
@@ -285,7 +285,7 @@
     },
     {
       "rank": 34,
-      "ticker": "GOVX",
+      "ticker": "DRUG",
       "sector": "Healthcare",
       "industry": "Biotechnology",
       "classificationStatus": "verified",
@@ -293,62 +293,54 @@
     },
     {
       "rank": 35,
-      "ticker": "ARAY",
-      "sector": "Healthcare",
-      "industry": "Medical Devices",
-      "classificationStatus": "verified",
-      "classificationSource": "StockAnalysis company profile"
-    },
-    {
-      "rank": 36,
-      "ticker": "RXST",
-      "sector": "Healthcare",
-      "industry": "Medical Devices",
-      "classificationStatus": "verified",
-      "classificationSource": "StockAnalysis company profile"
-    },
-    {
-      "rank": 37,
-      "ticker": "TTEC",
-      "sector": "Technology",
-      "industry": "Information Technology Services",
-      "classificationStatus": "verified",
-      "classificationSource": "StockAnalysis company profile"
-    },
-    {
-      "rank": 38,
-      "ticker": "BYND",
-      "sector": "Consumer Staples",
-      "industry": "Packaged Foods",
-      "classificationStatus": "verified",
-      "classificationSource": "StockAnalysis company profile"
-    },
-    {
-      "rank": 39,
-      "ticker": "S",
+      "ticker": "ATEN",
       "sector": "Technology",
       "industry": "Software - Infrastructure",
       "classificationStatus": "verified",
       "classificationSource": "StockAnalysis company profile"
     },
     {
-      "rank": 40,
-      "ticker": "OBX",
+      "rank": 36,
+      "ticker": "CIGL",
+      "sector": "Industrials",
+      "industry": "Security & Protection Services",
+      "classificationStatus": "verified",
+      "classificationSource": "StockAnalysis company profile"
+    },
+    {
+      "rank": 37,
+      "ticker": "CRTO",
+      "sector": "Communication Services",
+      "industry": "Advertising Agencies",
+      "classificationStatus": "verified",
+      "classificationSource": "StockAnalysis company profile"
+    },
+    {
+      "rank": 38,
+      "ticker": "SLS",
       "sector": "Healthcare",
       "industry": "Biotechnology",
+      "classificationStatus": "verified",
+      "classificationSource": "StockAnalysis company profile"
+    },
+    {
+      "rank": 39,
+      "ticker": "MOBI",
+      "sector": "Healthcare",
+      "industry": "Medical Devices",
+      "classificationStatus": "verified",
+      "classificationSource": "StockAnalysis company profile"
+    },
+    {
+      "rank": 40,
+      "ticker": "RBLX",
+      "sector": "Communication Services",
+      "industry": "Electronic Gaming & Multimedia",
       "classificationStatus": "verified",
       "classificationSource": "StockAnalysis company profile"
     },
     {
       "rank": 41,
-      "ticker": "INDP",
-      "sector": "Healthcare",
-      "industry": "Biotechnology",
-      "classificationStatus": "verified",
-      "classificationSource": "StockAnalysis company profile"
-    },
-    {
-      "rank": 42,
       "ticker": "ATEX",
       "sector": "Communication Services",
       "industry": "Telecom Services",
@@ -356,15 +348,63 @@
       "classificationSource": "StockAnalysis company profile"
     },
     {
+      "rank": 42,
+      "ticker": "PANW",
+      "sector": "Technology",
+      "industry": "Software - Infrastructure",
+      "classificationStatus": "verified",
+      "classificationSource": "StockAnalysis company profile"
+    },
+    {
       "rank": 43,
-      "ticker": "FIRY",
-      "sector": "Communication Services",
-      "industry": "Electronic Gaming & Multimedia",
+      "ticker": "TLS",
+      "sector": "Technology",
+      "industry": "Software - Infrastructure",
       "classificationStatus": "verified",
       "classificationSource": "StockAnalysis company profile"
     },
     {
       "rank": 44,
+      "ticker": "SENS",
+      "sector": "Healthcare",
+      "industry": "Medical Devices",
+      "classificationStatus": "verified",
+      "classificationSource": "StockAnalysis company profile"
+    },
+    {
+      "rank": 45,
+      "ticker": "TTEC",
+      "sector": "Technology",
+      "industry": "Information Technology Services",
+      "classificationStatus": "verified",
+      "classificationSource": "StockAnalysis company profile"
+    },
+    {
+      "rank": 46,
+      "ticker": "RXST",
+      "sector": "Healthcare",
+      "industry": "Medical Devices",
+      "classificationStatus": "verified",
+      "classificationSource": "StockAnalysis company profile"
+    },
+    {
+      "rank": 47,
+      "ticker": "CHTR",
+      "sector": "Communication Services",
+      "industry": "Telecom Services",
+      "classificationStatus": "verified",
+      "classificationSource": "StockAnalysis company profile"
+    },
+    {
+      "rank": 48,
+      "ticker": "USNA",
+      "sector": "Consumer Staples",
+      "industry": "Packaged Foods",
+      "classificationStatus": "verified",
+      "classificationSource": "StockAnalysis company profile"
+    },
+    {
+      "rank": 49,
       "ticker": "RSSS",
       "sector": "Technology",
       "industry": "Software - Application",
@@ -372,50 +412,10 @@
       "classificationSource": "StockAnalysis company profile"
     },
     {
-      "rank": 45,
-      "ticker": "LYCA",
-      "sector": "Healthcare",
-      "industry": "Biotechnology",
-      "classificationStatus": "verified",
-      "classificationSource": "StockAnalysis company profile"
-    },
-    {
-      "rank": 46,
-      "ticker": "OBIO",
-      "sector": "Healthcare",
-      "industry": "Biotechnology",
-      "classificationStatus": "verified",
-      "classificationSource": "StockAnalysis company profile"
-    },
-    {
-      "rank": 47,
-      "ticker": "BRVE",
-      "sector": "Healthcare",
-      "industry": "Biotechnology",
-      "classificationStatus": "verified",
-      "classificationSource": "StockAnalysis company profile"
-    },
-    {
-      "rank": 48,
-      "ticker": "BITI",
-      "sector": "Currency",
-      "industry": "Trading--Miscellaneous",
-      "classificationStatus": "verified",
-      "classificationSource": "StockAnalysis ETF profile"
-    },
-    {
-      "rank": 49,
-      "ticker": "IAM",
-      "sector": "Healthcare",
-      "industry": "Biotechnology",
-      "classificationStatus": "verified",
-      "classificationSource": "StockAnalysis company profile"
-    },
-    {
       "rank": 50,
-      "ticker": "ALEC",
-      "sector": "Healthcare",
-      "industry": "Biotechnology",
+      "ticker": "MGN",
+      "sector": "Industrials",
+      "industry": "Engineering & Construction",
       "classificationStatus": "verified",
       "classificationSource": "StockAnalysis company profile"
     }
