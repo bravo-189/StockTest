@@ -1,9 +1,9 @@
 {
   "metadata": {
     "rowCount": 128,
-    "latestDate": "2026-12-08",
+    "latestDate": "2026-12-09",
     "sourceStatus": "loaded",
-    "fetchedAt": "2026-12-09T04:43:00Z",
+    "fetchedAt": "2026-12-10T10:19:45Z",
     "historyWindow": "6mo",
     "lookbackDays": 183
   },
@@ -122,22 +122,40 @@
   ],
   "rows": [
     {
+      "date": "2026-12-09",
+      "up": 387,
+      "down": 160,
+      "ratio5": 0.77,
+      "ratio10": 1.29,
+      "t2108": 38.86,
+      "sp500": 7258.07,
+      "up25Quarter": 1016,
+      "down25Quarter": 1431,
+      "up25Month": 73,
+      "down25Month": 167,
+      "up50Month": 17,
+      "down50Month": 45,
+      "up13_34d": 1582,
+      "down13_34d": 1917,
+      "wordenUniverse": 6539
+    },
+    {
       "date": "2026-12-08",
-      "up": 186,
-      "down": 261,
+      "up": 187,
+      "down": 265,
       "ratio5": 0.72,
       "ratio10": 1.24,
-      "t2108": 36.11,
-      "sp500": 7255.63,
+      "t2108": 36.53,
+      "sp500": 7257.08,
       "up25Quarter": 950,
-      "down25Quarter": 1505,
+      "down25Quarter": 1506,
       "up25Month": 70,
       "down25Month": 227,
       "up50Month": 17,
       "down50Month": 50,
       "up13_34d": 1490,
-      "down13_34d": 2014,
-      "wordenUniverse": 6541
+      "down13_34d": 2015,
+      "wordenUniverse": 6538
     },
     {
       "date": "2026-12-07",
@@ -2406,24 +2424,6 @@
       "up13_34d": 1545,
       "down13_34d": 1817,
       "wordenUniverse": 6477
-    },
-    {
-      "date": "2026-06-08",
-      "up": 238,
-      "down": 141,
-      "ratio5": 0.59,
-      "ratio10": 1.12,
-      "t2108": 40.03,
-      "sp500": 7405.73,
-      "up25Quarter": 1383,
-      "down25Quarter": 1109,
-      "up25Month": 126,
-      "down25Month": 143,
-      "up50Month": 35,
-      "down50Month": 24,
-      "up13_34d": 1456,
-      "down13_34d": 1845,
-      "wordenUniverse": 6474
     }
   ]
 }
