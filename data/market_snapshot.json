@@ -2,7 +2,7 @@
   "metadata": {
     "schemaVersion": "1.0",
     "sourceStatus": "loaded",
-    "fetchedAt": "2026-12-10T10:19:45Z",
+    "fetchedAt": "2026-12-10T14:16:28Z",
     "latestDate": "2026-12-10",
     "requiredCount": 76,
     "loadedCount": 76,
@@ -150,7 +150,9 @@
         "IHI",
         "IPAY"
       ]
-    }
+    },
+    "dailyRefreshDate": "2026-12-09",
+    "dailyRefreshAt": "2026-12-10T14:16:28Z"
   },
   "sources": {
     "equities": {
@@ -77201,14 +77203,14 @@
           "open": 50431.94,
           "high": 50434.99,
           "low": 47505.4,
-          "close": 47796.15,
-          "volume": 14202.90494
+          "close": 48231.51,
+          "volume": 19567.60477
         }
       ],
       "latest": {
         "date": "2026-12-10",
-        "close": 47796.15,
-        "change": -5.2285
+        "close": 48231.51,
+        "change": -4.3653
       },
       "latestDate": "2026-12-10",
       "kind": "crypto",
@@ -77277,10 +77279,32 @@
           "date": "2026-12-10",
           "time": "10:00",
           "open": 47785.85,
-          "high": 48008.02,
+          "high": 48333.28,
           "low": 47755.18,
-          "close": 47800.73,
-          "volume": 366.82567,
+          "close": 48240.18,
+          "volume": 1796.38949,
+          "status": "complete"
+        },
+        {
+          "timestamp": "2026-12-10T12:00:00Z",
+          "date": "2026-12-10",
+          "time": "12:00",
+          "open": 48240.18,
+          "high": 48823.55,
+          "low": 47905.38,
+          "close": 48149.79,
+          "volume": 3577.96652,
+          "status": "complete"
+        },
+        {
+          "timestamp": "2026-12-10T14:00:00Z",
+          "date": "2026-12-10",
+          "time": "14:00",
+          "open": 48149.78,
+          "high": 48374.08,
+          "low": 48104.49,
+          "close": 48224.65,
+          "volume": 357.43241,
           "status": "incomplete"
         }
       ],
