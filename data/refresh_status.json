@@ -2,25 +2,25 @@
   "schemaVersion": "1.0",
   "status": "ok",
   "refreshMode": "daily-close",
-  "attemptedAt": "2026-12-10T14:16:28Z",
-  "lastCompletedAt": "2026-12-10T14:16:28Z",
-  "lastFullSuccessAt": "2026-12-10T14:16:28Z",
+  "attemptedAt": "2026-12-11T05:46:16Z",
+  "lastCompletedAt": "2026-12-11T05:46:16Z",
+  "lastFullSuccessAt": "2026-12-11T05:46:16Z",
   "sources": {
     "market": {
       "status": "loaded",
-      "latestDate": "2026-12-10",
+      "latestDate": "2026-12-11",
       "loadedCount": 76,
       "requiredCount": 76,
       "missingCount": 0
     },
     "stockbee": {
       "status": "loaded",
-      "latestDate": "2026-12-09",
+      "latestDate": "2026-12-10",
       "rowCount": 128
     },
     "stockbeeMomentum": {
       "status": "loaded",
-      "latestDate": "2026-12-09",
+      "latestDate": "2026-12-10",
       "rowCount": 50,
       "isStale": false,
       "classificationVerifiedCount": 50,
