@@ -2,7 +2,7 @@
   "metadata": {
     "schemaVersion": "1.0",
     "sourceStatus": "loaded",
-    "fetchedAt": "2026-12-16T17:02:42Z",
+    "fetchedAt": "2026-12-16T23:57:38Z",
     "latestDate": "2026-12-16",
     "requiredCount": 76,
     "loadedCount": 76,
@@ -151,7 +151,7 @@
         "IPAY"
       ]
     },
-    "btcRefreshAt": "2026-12-16T17:02:42Z",
+    "btcRefreshAt": "2026-12-16T23:57:38Z",
     "btcLatestDate": "2026-12-16",
     "btcIntraday": {
       "requested": [
@@ -77216,15 +77216,15 @@
           "date": "2026-12-16",
           "open": 44306.36,
           "high": 45239.99,
-          "low": 42547.49,
-          "close": 43036.53,
-          "volume": 25121.33028
+          "low": 42507.0,
+          "close": 44063.92,
+          "volume": 34972.66013
         }
       ],
       "latest": {
         "date": "2026-12-16",
-        "close": 43036.53,
-        "change": -2.866
+        "close": 44063.92,
+        "change": -0.5472
       },
       "latestDate": "2026-12-16",
       "kind": "crypto",
@@ -77326,10 +77326,43 @@
           "date": "2026-12-16",
           "time": "16:00",
           "open": 42846.72,
-          "high": 43080.29,
+          "high": 43147.73,
           "low": 42547.49,
-          "close": 43028.92,
-          "volume": 4125.51155,
+          "close": 42699.18,
+          "volume": 5545.44186,
+          "status": "complete"
+        },
+        {
+          "timestamp": "2026-12-16T18:00:00Z",
+          "date": "2026-12-16",
+          "time": "18:00",
+          "open": 42699.17,
+          "high": 43885.73,
+          "low": 42507.0,
+          "close": 43788.79,
+          "volume": 4089.13898,
+          "status": "complete"
+        },
+        {
+          "timestamp": "2026-12-16T20:00:00Z",
+          "date": "2026-12-16",
+          "time": "20:00",
+          "open": 43788.79,
+          "high": 44175.0,
+          "low": 43713.48,
+          "close": 43976.55,
+          "volume": 2683.27133,
+          "status": "complete"
+        },
+        {
+          "timestamp": "2026-12-16T22:00:00Z",
+          "date": "2026-12-16",
+          "time": "22:00",
+          "open": 43976.55,
+          "high": 44295.42,
+          "low": 43762.17,
+          "close": 44063.29,
+          "volume": 1658.6337,
           "status": "incomplete"
         }
       ],
