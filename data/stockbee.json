@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "rowCount": 127,
-    "latestDate": "2026-12-14",
+    "rowCount": 128,
+    "latestDate": "2026-12-15",
     "sourceStatus": "loaded",
-    "fetchedAt": "2026-12-15T11:21:30Z",
+    "fetchedAt": "2026-12-16T05:52:24Z",
     "historyWindow": "6mo",
     "lookbackDays": 183
   },
@@ -121,6 +121,24 @@
     }
   ],
   "rows": [
+    {
+      "date": "2026-12-15",
+      "up": 181,
+      "down": 332,
+      "ratio5": 0.57,
+      "ratio10": 0.64,
+      "t2108": 19.16,
+      "sp500": 6893.32,
+      "up25Quarter": 765,
+      "down25Quarter": 1674,
+      "up25Month": 83,
+      "down25Month": 153,
+      "up50Month": 26,
+      "down50Month": 43,
+      "up13_34d": 1070,
+      "down13_34d": 2509,
+      "wordenUniverse": 6537
+    },
     {
       "date": "2026-12-14",
       "up": 146,
