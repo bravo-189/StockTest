@@ -2,7 +2,7 @@
   "metadata": {
     "schemaVersion": "1.0",
     "sourceStatus": "loaded",
-    "fetchedAt": "2026-12-16T05:52:24Z",
+    "fetchedAt": "2026-12-16T11:40:22Z",
     "latestDate": "2026-12-16",
     "requiredCount": 76,
     "loadedCount": 76,
@@ -69,7 +69,7 @@
     "holdings": {
       "provider": "StockAnalysis (source listed: Finnhub) plus issuer overrides",
       "access": "public read-only",
-      "fetchedAt": "2026-12-15T11:21:30Z",
+      "fetchedAt": "2026-12-16T11:40:22Z",
       "requestedCount": 71,
       "loadedCount": 71,
       "missing": [],
@@ -77200,15 +77200,15 @@
           "date": "2026-12-16",
           "open": 44306.36,
           "high": 45239.99,
-          "low": 44127.26,
-          "close": 44746.6,
-          "volume": 6126.36108
+          "low": 43411.0,
+          "close": 43993.27,
+          "volume": 13035.20618
         }
       ],
       "latest": {
         "date": "2026-12-16",
-        "close": 44746.6,
-        "change": 0.9936
+        "close": 43993.27,
+        "change": -0.7066
       },
       "latestDate": "2026-12-16",
       "kind": "crypto",
@@ -77246,8 +77246,41 @@
           "open": 44830.4,
           "high": 45239.99,
           "low": 44724.1,
-          "close": 44764.29,
-          "volume": 1767.05082,
+          "close": 44756.42,
+          "volume": 1968.07337,
+          "status": "complete"
+        },
+        {
+          "timestamp": "2026-12-16T06:00:00Z",
+          "date": "2026-12-16",
+          "time": "06:00",
+          "open": 44756.42,
+          "high": 44814.95,
+          "low": 43923.64,
+          "close": 44574.74,
+          "volume": 2782.57313,
+          "status": "complete"
+        },
+        {
+          "timestamp": "2026-12-16T08:00:00Z",
+          "date": "2026-12-16",
+          "time": "08:00",
+          "open": 44574.74,
+          "high": 44600.0,
+          "low": 43411.0,
+          "close": 43821.0,
+          "volume": 2336.92711,
+          "status": "complete"
+        },
+        {
+          "timestamp": "2026-12-16T10:00:00Z",
+          "date": "2026-12-16",
+          "time": "10:00",
+          "open": 43820.99,
+          "high": 44110.0,
+          "low": 43600.78,
+          "close": 43993.26,
+          "volume": 1588.06927,
           "status": "incomplete"
         }
       ],
@@ -307606,8 +307639,8 @@
       "ticker": "IBIT",
       "provider": "iShares issuer holdings CSV",
       "providerUrl": "https://www.ishares.com/us/products/333011/ishares-bitcoin-trust-etf/latest-holdings.csv",
-      "fetchedAt": "2026-12-15T11:21:30Z",
-      "asOf": "Dec 11, 2026",
+      "fetchedAt": "2026-12-16T11:40:22Z",
+      "asOf": "Dec 14, 2026",
       "freshness": "daily",
       "updateFrequency": "daily",
       "totalHoldings": 2,
@@ -307621,7 +307654,7 @@
           "name": "BITCOIN",
           "weight": 100.0,
           "weightUnit": "percent",
-          "shares": "710,295.86530"
+          "shares": "706,991.98050"
         },
         {
           "rank": 2,
@@ -307630,7 +307663,7 @@
           "name": "USD CASH",
           "weight": 0.0,
           "weightUnit": "percent",
-          "shares": "46,852.35000"
+          "shares": "46,852.34000"
         }
       ],
       "status": "loaded",
@@ -307640,12 +307673,12 @@
       "ticker": "USO",
       "provider": "USCF issuer holdings API",
       "providerUrl": "https://secure.alpsinc.com/MarketingAPI/api/v1/holding/USO/full",
-      "fetchedAt": "2026-12-15T11:21:30Z",
-      "asOf": "2026-12-14T06:00:00",
+      "fetchedAt": "2026-12-16T11:40:22Z",
+      "asOf": "2026-12-15T06:00:00",
       "freshness": "daily",
       "updateFrequency": "daily",
       "totalHoldings": 12,
-      "top10Weight": 196.13,
+      "top10Weight": 202.59,
       "weightUnit": "percent",
       "weightBasis": "source-reported gross exposure",
       "holdings": [
@@ -307654,16 +307687,16 @@
           "ticker": "CLG7",
           "sourceTicker": "CLG7",
           "name": "WTI CRUDE FUTURE Feb27",
-          "weight": 80.47,
+          "weight": 85.07,
           "weightUnit": "percent",
-          "shares": "17549.0"
+          "shares": "17550.0"
         },
         {
           "rank": 2,
           "ticker": "DSVXX",
           "sourceTicker": "DSVXX",
           "name": "DREY INST PREF GOV MM INST 6546",
-          "weight": 47.95,
+          "weight": 51.49,
           "weightUnit": "percent",
           "shares": "804000000.0"
         },
@@ -307672,16 +307705,16 @@
           "ticker": "US DOLLARS",
           "sourceTicker": "US DOLLARS",
           "name": "US DOLLARS",
-          "weight": 24.92,
+          "weight": 19.67,
           "weightUnit": "percent",
-          "shares": "417746376.21"
+          "shares": "307122930.18"
         },
         {
           "rank": 4,
           "ticker": "912797VJ3",
           "sourceTicker": "912797VJ3",
           "name": "TREASURY BILL 0 12/31/2026",
-          "weight": 8.93,
+          "weight": 9.59,
           "weightUnit": "percent",
           "shares": "150000000.0"
         },
@@ -307690,7 +307723,7 @@
           "ticker": "912797VV6",
           "sourceTicker": "912797VV6",
           "name": "TREASURY BILL 0 2/4/2027",
-          "weight": 8.9,
+          "weight": 9.56,
           "weightUnit": "percent",
           "shares": "150000000.0"
         },
@@ -307699,7 +307732,7 @@
           "ticker": "MQCP361ET",
           "sourceTicker": "MQCP361ET",
           "name": "TRS MACQUARIE MQCP361E 07212026",
-          "weight": 7.38,
+          "weight": 7.8,
           "weightUnit": "percent",
           "shares": "2195848.14"
         },
@@ -307708,7 +307741,7 @@
           "ticker": "SGIXCWTIT",
           "sourceTicker": "SGIXCWTIT",
           "name": "TRS SOC GEN SGIXCWTI  06182026",
-          "weight": 6.75,
+          "weight": 7.14,
           "weightUnit": "percent",
           "shares": "977427.59"
         },
@@ -307717,16 +307750,16 @@
           "ticker": "USD",
           "sourceTicker": "USD",
           "name": "BNY CASH RESERVE",
-          "weight": 4.87,
+          "weight": 5.87,
           "weightUnit": "percent",
-          "shares": "81714711.3"
+          "shares": "91668156.43"
         },
         {
           "rank": 9,
           "ticker": "912797TC1",
           "sourceTicker": "912797TC1",
           "name": "TREASURY BILL 0 12/24/2026",
-          "weight": 2.98,
+          "weight": 3.2,
           "weightUnit": "percent",
           "shares": "50000000.0"
         },
@@ -307735,7 +307768,7 @@
           "ticker": "912797VS3",
           "sourceTicker": "912797VS3",
           "name": "TREASURY BILL 0 1/7/2027",
-          "weight": 2.98,
+          "weight": 3.2,
           "weightUnit": "percent",
           "shares": "50000000.0"
         }
