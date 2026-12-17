@@ -2,7 +2,7 @@
   "metadata": {
     "schemaVersion": "1.0",
     "sourceStatus": "loaded",
-    "fetchedAt": "2026-12-17T12:51:38Z",
+    "fetchedAt": "2026-12-17T18:57:35Z",
     "latestDate": "2026-12-17",
     "requiredCount": 76,
     "loadedCount": 76,
@@ -152,7 +152,23 @@
       ]
     },
     "dailyRefreshDate": "2026-12-16",
-    "dailyRefreshAt": "2026-12-17T12:51:38Z"
+    "dailyRefreshAt": "2026-12-17T12:51:38Z",
+    "btcRefreshAt": "2026-12-17T18:57:35Z",
+    "btcLatestDate": "2026-12-17",
+    "btcIntraday": {
+      "requested": [
+        "SPX",
+        "NDX",
+        "DJI",
+        "RUT",
+        "BTC"
+      ],
+      "loaded": [
+        "BTC"
+      ],
+      "missing": [],
+      "sourceStatus": "loaded"
+    }
   },
   "sources": {
     "equities": {
@@ -77201,16 +77217,16 @@
         {
           "date": "2026-12-17",
           "open": 44038.32,
-          "high": 45947.18,
+          "high": 46493.32,
           "low": 43869.14,
-          "close": 45714.17,
-          "volume": 13916.38772
+          "close": 46182.87,
+          "volume": 23239.63343
         }
       ],
       "latest": {
         "date": "2026-12-17",
-        "close": 45714.17,
-        "change": 3.8061
+        "close": 46182.87,
+        "change": 4.8704
       },
       "latestDate": "2026-12-17",
       "kind": "crypto",
@@ -77291,9 +77307,42 @@
           "time": "12:00",
           "open": 45763.13,
           "high": 45947.18,
-          "low": 45650.0,
-          "close": 45714.77,
-          "volume": 950.64406,
+          "low": 45445.33,
+          "close": 45564.43,
+          "volume": 2343.20754,
+          "status": "complete"
+        },
+        {
+          "timestamp": "2026-12-17T14:00:00Z",
+          "date": "2026-12-17",
+          "time": "14:00",
+          "open": 45564.28,
+          "high": 46302.64,
+          "low": 45064.89,
+          "close": 45536.4,
+          "volume": 4416.03541,
+          "status": "complete"
+        },
+        {
+          "timestamp": "2026-12-17T16:00:00Z",
+          "date": "2026-12-17",
+          "time": "16:00",
+          "open": 45536.51,
+          "high": 46408.57,
+          "low": 45476.7,
+          "close": 46287.8,
+          "volume": 2457.97973,
+          "status": "complete"
+        },
+        {
+          "timestamp": "2026-12-17T18:00:00Z",
+          "date": "2026-12-17",
+          "time": "18:00",
+          "open": 46287.79,
+          "high": 46493.32,
+          "low": 46067.0,
+          "close": 46182.87,
+          "volume": 1054.12593,
           "status": "incomplete"
         }
       ],
@@ -77303,10 +77352,6 @@
         "interval": "2h",
         "timezone": "UTC",
         "latestDate": "2026-12-17"
-      },
-      "relativeStrengthRating": {
-        "sector": {},
-        "industry": {}
       }
     },
     "COPX": {
