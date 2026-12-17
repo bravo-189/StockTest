@@ -2,7 +2,7 @@
   "metadata": {
     "schemaVersion": "1.0",
     "sourceStatus": "loaded",
-    "fetchedAt": "2026-12-17T18:57:35Z",
+    "fetchedAt": "2026-12-17T23:33:48Z",
     "latestDate": "2026-12-17",
     "requiredCount": 76,
     "loadedCount": 76,
@@ -153,7 +153,7 @@
     },
     "dailyRefreshDate": "2026-12-16",
     "dailyRefreshAt": "2026-12-17T12:51:38Z",
-    "btcRefreshAt": "2026-12-17T18:57:35Z",
+    "btcRefreshAt": "2026-12-17T23:33:48Z",
     "btcLatestDate": "2026-12-17",
     "btcIntraday": {
       "requested": [
@@ -77219,14 +77219,14 @@
           "open": 44038.32,
           "high": 46493.32,
           "low": 43869.14,
-          "close": 46182.87,
-          "volume": 23239.63343
+          "close": 45078.66,
+          "volume": 27552.99221
         }
       ],
       "latest": {
         "date": "2026-12-17",
-        "close": 46182.87,
-        "change": 4.8704
+        "close": 45078.66,
+        "change": 2.363
       },
       "latestDate": "2026-12-17",
       "kind": "crypto",
@@ -77340,9 +77340,31 @@
           "time": "18:00",
           "open": 46287.79,
           "high": 46493.32,
-          "low": 46067.0,
-          "close": 46182.87,
-          "volume": 1054.12593,
+          "low": 45855.58,
+          "close": 45890.08,
+          "volume": 2064.56217,
+          "status": "complete"
+        },
+        {
+          "timestamp": "2026-12-17T20:00:00Z",
+          "date": "2026-12-17",
+          "time": "20:00",
+          "open": 45890.09,
+          "high": 46230.53,
+          "low": 45811.0,
+          "close": 45990.49,
+          "volume": 1910.89872,
+          "status": "complete"
+        },
+        {
+          "timestamp": "2026-12-17T22:00:00Z",
+          "date": "2026-12-17",
+          "time": "22:00",
+          "open": 45990.49,
+          "high": 45991.86,
+          "low": 44976.87,
+          "close": 45066.01,
+          "volume": 1392.22707,
           "status": "incomplete"
         }
       ],
