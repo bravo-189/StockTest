@@ -3,7 +3,7 @@
     "rowCount": 128,
     "latestDate": "2026-12-16",
     "sourceStatus": "loaded",
-    "fetchedAt": "2026-12-17T05:40:28Z",
+    "fetchedAt": "2026-12-17T12:51:38Z",
     "historyWindow": "6mo",
     "lookbackDays": 183
   },
@@ -123,21 +123,21 @@
   "rows": [
     {
       "date": "2026-12-16",
-      "up": 362,
-      "down": 247,
+      "up": 371,
+      "down": 249,
       "ratio5": 0.53,
-      "ratio10": 0.63,
-      "t2108": 19.93,
-      "sp500": 6970.32,
+      "ratio10": 0.64,
+      "t2108": 20.4,
+      "sp500": 6974.08,
       "up25Quarter": 797,
-      "down25Quarter": 1613,
+      "down25Quarter": 1614,
       "up25Month": 101,
       "down25Month": 116,
       "up50Month": 24,
       "down50Month": 38,
-      "up13_34d": 1110,
-      "down13_34d": 2446,
-      "wordenUniverse": 6535
+      "up13_34d": 1111,
+      "down13_34d": 2447,
+      "wordenUniverse": 6528
     },
     {
       "date": "2026-12-15",
