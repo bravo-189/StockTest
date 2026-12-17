@@ -2,9 +2,9 @@
   "schemaVersion": "1.0",
   "status": "ok",
   "refreshMode": "daily-close",
-  "attemptedAt": "2026-12-17T05:40:28Z",
-  "lastCompletedAt": "2026-12-17T05:40:28Z",
-  "lastFullSuccessAt": "2026-12-17T05:40:28Z",
+  "attemptedAt": "2026-12-17T12:51:38Z",
+  "lastCompletedAt": "2026-12-17T12:51:38Z",
+  "lastFullSuccessAt": "2026-12-17T12:51:38Z",
   "sources": {
     "market": {
       "status": "loaded",
