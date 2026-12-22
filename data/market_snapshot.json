@@ -2,7 +2,7 @@
   "metadata": {
     "schemaVersion": "1.0",
     "sourceStatus": "loaded",
-    "fetchedAt": "2026-12-22T06:33:07Z",
+    "fetchedAt": "2026-12-22T06:34:57Z",
     "latestDate": "2026-12-22",
     "requiredCount": 76,
     "loadedCount": 76,
@@ -77057,14 +77057,14 @@
           "open": 45047.52,
           "high": 45917.13,
           "low": 44701.22,
-          "close": 44891.96,
-          "volume": 7673.84836
+          "close": 44908.53,
+          "volume": 7684.94894
         }
       ],
       "latest": {
         "date": "2026-12-22",
-        "close": 44891.96,
-        "change": -0.3453
+        "close": 44908.53,
+        "change": -0.3085
       },
       "latestDate": "2026-12-22",
       "kind": "crypto",
@@ -77113,8 +77113,8 @@
           "open": 44809.65,
           "high": 45014.86,
           "low": 44701.22,
-          "close": 44893.1,
-          "volume": 470.55124,
+          "close": 44896.44,
+          "volume": 482.60717,
           "status": "incomplete"
         }
       ],
