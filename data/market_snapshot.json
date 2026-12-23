@@ -2,7 +2,7 @@
   "metadata": {
     "schemaVersion": "1.0",
     "sourceStatus": "loaded",
-    "fetchedAt": "2026-12-23T02:10:54Z",
+    "fetchedAt": "2026-12-23T05:48:54Z",
     "latestDate": "2026-12-23",
     "requiredCount": 76,
     "loadedCount": 76,
@@ -152,7 +152,23 @@
       ]
     },
     "dailyRefreshDate": "2026-12-22",
-    "dailyRefreshAt": "2026-12-23T02:10:53Z"
+    "dailyRefreshAt": "2026-12-23T02:10:53Z",
+    "btcRefreshAt": "2026-12-23T05:48:54Z",
+    "btcLatestDate": "2026-12-23",
+    "btcIntraday": {
+      "requested": [
+        "SPX",
+        "NDX",
+        "DJI",
+        "RUT",
+        "BTC"
+      ],
+      "loaded": [
+        "BTC"
+      ],
+      "missing": [],
+      "sourceStatus": "loaded"
+    }
   },
   "sources": {
     "equities": {
@@ -77202,15 +77218,15 @@
           "date": "2026-12-23",
           "open": 48033.77,
           "high": 48146.68,
-          "low": 46733.33,
-          "close": 46887.84,
-          "volume": 4110.54186
+          "low": 46698.36,
+          "close": 47160.1,
+          "volume": 7147.33382
         }
       ],
       "latest": {
         "date": "2026-12-23",
-        "close": 46887.84,
-        "change": -2.3857
+        "close": 47160.1,
+        "change": -1.8189
       },
       "latestDate": "2026-12-23",
       "kind": "crypto",
@@ -77235,10 +77251,21 @@
           "date": "2026-12-23",
           "time": "02:00",
           "open": 47237.18,
-          "high": 47289.44,
-          "low": 46733.33,
-          "close": 46891.43,
-          "volume": 928.62731,
+          "high": 47525.0,
+          "low": 46698.36,
+          "close": 47043.86,
+          "volume": 2851.49872,
+          "status": "complete"
+        },
+        {
+          "timestamp": "2026-12-23T04:00:00Z",
+          "date": "2026-12-23",
+          "time": "04:00",
+          "open": 47043.86,
+          "high": 47399.99,
+          "low": 46936.86,
+          "close": 47160.11,
+          "volume": 1106.57707,
           "status": "incomplete"
         }
       ],
@@ -77248,10 +77275,6 @@
         "interval": "2h",
         "timezone": "UTC",
         "latestDate": "2026-12-23"
-      },
-      "relativeStrengthRating": {
-        "sector": {},
-        "industry": {}
       }
     },
     "COPX": {
