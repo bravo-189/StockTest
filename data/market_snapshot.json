@@ -2,7 +2,7 @@
   "metadata": {
     "schemaVersion": "1.0",
     "sourceStatus": "loaded",
-    "fetchedAt": "2026-12-23T05:48:54Z",
+    "fetchedAt": "2026-12-23T11:22:42Z",
     "latestDate": "2026-12-23",
     "requiredCount": 76,
     "loadedCount": 76,
@@ -153,7 +153,7 @@
     },
     "dailyRefreshDate": "2026-12-22",
     "dailyRefreshAt": "2026-12-23T02:10:53Z",
-    "btcRefreshAt": "2026-12-23T05:48:54Z",
+    "btcRefreshAt": "2026-12-23T11:22:42Z",
     "btcLatestDate": "2026-12-23",
     "btcIntraday": {
       "requested": [
@@ -77219,14 +77219,14 @@
           "open": 48033.77,
           "high": 48146.68,
           "low": 46698.36,
-          "close": 47160.1,
-          "volume": 7147.33382
+          "close": 47242.26,
+          "volume": 10662.08351
         }
       ],
       "latest": {
         "date": "2026-12-23",
-        "close": 47160.1,
-        "change": -1.8189
+        "close": 47242.26,
+        "change": -1.6478
       },
       "latestDate": "2026-12-23",
       "kind": "crypto",
@@ -77264,8 +77264,41 @@
           "open": 47043.86,
           "high": 47399.99,
           "low": 46936.86,
-          "close": 47160.11,
-          "volume": 1106.57707,
+          "close": 47110.88,
+          "volume": 1206.3036,
+          "status": "complete"
+        },
+        {
+          "timestamp": "2026-12-23T06:00:00Z",
+          "date": "2026-12-23",
+          "time": "06:00",
+          "open": 47110.88,
+          "high": 47496.52,
+          "low": 47074.47,
+          "close": 47437.9,
+          "volume": 1358.6266,
+          "status": "complete"
+        },
+        {
+          "timestamp": "2026-12-23T08:00:00Z",
+          "date": "2026-12-23",
+          "time": "08:00",
+          "open": 47437.91,
+          "high": 47477.12,
+          "low": 47137.42,
+          "close": 47169.53,
+          "volume": 1299.78894,
+          "status": "complete"
+        },
+        {
+          "timestamp": "2026-12-23T10:00:00Z",
+          "date": "2026-12-23",
+          "time": "10:00",
+          "open": 47169.53,
+          "high": 47375.0,
+          "low": 47034.02,
+          "close": 47243.08,
+          "volume": 756.64302,
           "status": "incomplete"
         }
       ],
