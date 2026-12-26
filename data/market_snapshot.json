@@ -2,7 +2,7 @@
   "metadata": {
     "schemaVersion": "1.0",
     "sourceStatus": "loaded",
-    "fetchedAt": "2026-12-26T18:46:57Z",
+    "fetchedAt": "2026-12-26T23:35:57Z",
     "latestDate": "2026-12-26",
     "requiredCount": 76,
     "loadedCount": 76,
@@ -69,7 +69,7 @@
     "holdings": {
       "provider": "StockAnalysis (source listed: Finnhub) plus issuer overrides",
       "access": "public read-only",
-      "fetchedAt": "2026-12-25T13:33:54Z",
+      "fetchedAt": "2026-12-26T23:35:57Z",
       "requestedCount": 71,
       "loadedCount": 71,
       "missing": [],
@@ -152,23 +152,7 @@
       ]
     },
     "dailyRefreshDate": "2026-12-24",
-    "dailyRefreshAt": "2026-12-26T12:51:36Z",
-    "btcRefreshAt": "2026-12-26T18:46:57Z",
-    "btcLatestDate": "2026-12-26",
-    "btcIntraday": {
-      "requested": [
-        "SPX",
-        "NDX",
-        "DJI",
-        "RUT",
-        "BTC"
-      ],
-      "loaded": [
-        "BTC"
-      ],
-      "missing": [],
-      "sourceStatus": "loaded"
-    }
+    "dailyRefreshAt": "2026-12-26T23:35:57Z"
   },
   "sources": {
     "equities": {
@@ -75635,14 +75619,14 @@
           "open": 49907.11,
           "high": 50143.45,
           "low": 48688.0,
-          "close": 49664.67,
-          "volume": 12415.10128
+          "close": 49331.76,
+          "volume": 14903.67147
         }
       ],
       "latest": {
         "date": "2026-12-26",
-        "close": 49664.67,
-        "change": -0.4858
+        "close": 49331.76,
+        "change": -1.1529
       },
       "latestDate": "2026-12-26",
       "kind": "crypto",
@@ -75757,8 +75741,30 @@
           "open": 49391.53,
           "high": 49733.96,
           "low": 49391.53,
-          "close": 49661.09,
-          "volume": 586.42221,
+          "close": 49504.36,
+          "volume": 883.02528,
+          "status": "complete"
+        },
+        {
+          "timestamp": "2026-12-26T20:00:00Z",
+          "date": "2026-12-26",
+          "time": "20:00",
+          "open": 49504.35,
+          "high": 49504.35,
+          "low": 49133.33,
+          "close": 49222.98,
+          "volume": 1681.4518,
+          "status": "complete"
+        },
+        {
+          "timestamp": "2026-12-26T22:00:00Z",
+          "date": "2026-12-26",
+          "time": "22:00",
+          "open": 49222.97,
+          "high": 49427.75,
+          "low": 48966.67,
+          "close": 49325.8,
+          "volume": 511.42987,
           "status": "incomplete"
         }
       ],
@@ -75768,6 +75774,10 @@
         "interval": "2h",
         "timezone": "UTC",
         "latestDate": "2026-12-26"
+      },
+      "relativeStrengthRating": {
+        "sector": {},
+        "industry": {}
       }
     },
     "COPX": {
@@ -306113,8 +306123,8 @@
       "ticker": "IBIT",
       "provider": "iShares issuer holdings CSV",
       "providerUrl": "https://www.ishares.com/us/products/333011/ishares-bitcoin-trust-etf/latest-holdings.csv",
-      "fetchedAt": "2026-12-25T13:33:54Z",
-      "asOf": "Dec 23, 2026",
+      "fetchedAt": "2026-12-26T23:35:57Z",
+      "asOf": "Dec 24, 2026",
       "freshness": "daily",
       "updateFrequency": "daily",
       "totalHoldings": 2,
@@ -306128,7 +306138,7 @@
           "name": "BITCOIN",
           "weight": 100.0,
           "weightUnit": "percent",
-          "shares": "699,886.39380"
+          "shares": "702,692.26240"
         },
         {
           "rank": 2,
@@ -306147,7 +306157,7 @@
       "ticker": "USO",
       "provider": "USCF issuer holdings API",
       "providerUrl": "https://secure.alpsinc.com/MarketingAPI/api/v1/holding/USO/full",
-      "fetchedAt": "2026-12-25T13:33:54Z",
+      "fetchedAt": "2026-12-26T23:35:57Z",
       "asOf": "2026-12-24T06:00:00",
       "freshness": "daily",
       "updateFrequency": "daily",
