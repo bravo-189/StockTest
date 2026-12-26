@@ -2,8 +2,8 @@
   "metadata": {
     "schemaVersion": "1.0",
     "sourceStatus": "loaded",
-    "fetchedAt": "2026-12-25T23:53:17Z",
-    "latestDate": "2026-12-25",
+    "fetchedAt": "2026-12-26T05:39:24Z",
+    "latestDate": "2026-12-26",
     "requiredCount": 76,
     "loadedCount": 76,
     "missing": [],
@@ -15,7 +15,7 @@
     "comparisonDate": "2026-12-24",
     "calendarLatestDates": {
       "us-equity": "2026-12-24",
-      "crypto-24x7": "2026-12-25"
+      "crypto-24x7": "2026-12-26"
     },
     "calendars": {
       "us-equity": {
@@ -152,23 +152,7 @@
       ]
     },
     "dailyRefreshDate": "2026-12-24",
-    "dailyRefreshAt": "2026-12-25T13:33:54Z",
-    "btcRefreshAt": "2026-12-25T23:53:17Z",
-    "btcLatestDate": "2026-12-25",
-    "btcIntraday": {
-      "requested": [
-        "SPX",
-        "NDX",
-        "DJI",
-        "RUT",
-        "BTC"
-      ],
-      "loaded": [
-        "BTC"
-      ],
-      "missing": [],
-      "sourceStatus": "loaded"
-    }
+    "dailyRefreshAt": "2026-12-26T05:39:24Z"
   },
   "sources": {
     "equities": {
@@ -74919,14 +74903,6 @@
       "providerUrl": "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&interval=1d&limit=90",
       "bars": [
         {
-          "date": "2026-09-27",
-          "open": 84433.11,
-          "high": 85159.03,
-          "low": 84132.0,
-          "close": 84472.0,
-          "volume": 9615.12963
-        },
-        {
           "date": "2026-09-28",
           "open": 84472.01,
           "high": 84999.0,
@@ -75635,16 +75611,24 @@
           "open": 49212.94,
           "high": 50704.68,
           "low": 49100.0,
-          "close": 49938.79,
-          "volume": 23846.06917
+          "close": 49907.12,
+          "volume": 23880.16485
+        },
+        {
+          "date": "2026-12-26",
+          "open": 49907.11,
+          "high": 50143.45,
+          "low": 48741.45,
+          "close": 48999.87,
+          "volume": 5705.31919
         }
       ],
       "latest": {
-        "date": "2026-12-25",
-        "close": 49938.79,
-        "change": 1.4749
+        "date": "2026-12-26",
+        "close": 48999.87,
+        "change": -1.8179
       },
-      "latestDate": "2026-12-25",
+      "latestDate": "2026-12-26",
       "kind": "crypto",
       "querySymbol": "BTCUSDT",
       "calendar": "crypto-24x7",
@@ -75652,135 +75636,36 @@
       "trend150": "数据不足",
       "intradayBars": [
         {
-          "timestamp": "2026-12-25T00:00:00Z",
-          "date": "2026-12-25",
+          "timestamp": "2026-12-26T00:00:00Z",
+          "date": "2026-12-26",
           "time": "00:00",
-          "open": 49212.94,
-          "high": 49605.38,
-          "low": 49100.0,
-          "close": 49554.56,
-          "volume": 1861.82469,
+          "open": 49907.11,
+          "high": 50087.53,
+          "low": 49683.35,
+          "close": 50013.41,
+          "volume": 1407.66577,
           "status": "complete"
         },
         {
-          "timestamp": "2026-12-25T02:00:00Z",
-          "date": "2026-12-25",
+          "timestamp": "2026-12-26T02:00:00Z",
+          "date": "2026-12-26",
           "time": "02:00",
-          "open": 49554.56,
-          "high": 49649.99,
-          "low": 49200.82,
-          "close": 49372.75,
-          "volume": 1231.33431,
+          "open": 50013.42,
+          "high": 50143.45,
+          "low": 48867.83,
+          "close": 49024.12,
+          "volume": 3010.79038,
           "status": "complete"
         },
         {
-          "timestamp": "2026-12-25T04:00:00Z",
-          "date": "2026-12-25",
+          "timestamp": "2026-12-26T04:00:00Z",
+          "date": "2026-12-26",
           "time": "04:00",
-          "open": 49372.76,
-          "high": 49859.56,
-          "low": 49210.56,
-          "close": 49697.45,
-          "volume": 1952.97307,
-          "status": "complete"
-        },
-        {
-          "timestamp": "2026-12-25T06:00:00Z",
-          "date": "2026-12-25",
-          "time": "06:00",
-          "open": 49697.45,
-          "high": 50261.71,
-          "low": 49402.38,
-          "close": 49836.98,
-          "volume": 2866.05788,
-          "status": "complete"
-        },
-        {
-          "timestamp": "2026-12-25T08:00:00Z",
-          "date": "2026-12-25",
-          "time": "08:00",
-          "open": 49836.98,
-          "high": 50567.55,
-          "low": 49590.73,
-          "close": 50374.99,
-          "volume": 4136.76109,
-          "status": "complete"
-        },
-        {
-          "timestamp": "2026-12-25T10:00:00Z",
-          "date": "2026-12-25",
-          "time": "10:00",
-          "open": 50374.99,
-          "high": 50704.68,
-          "low": 50111.0,
-          "close": 50343.18,
-          "volume": 2608.61142,
-          "status": "complete"
-        },
-        {
-          "timestamp": "2026-12-25T12:00:00Z",
-          "date": "2026-12-25",
-          "time": "12:00",
-          "open": 50343.19,
-          "high": 50435.0,
-          "low": 49418.61,
-          "close": 49769.33,
-          "volume": 2473.21346,
-          "status": "complete"
-        },
-        {
-          "timestamp": "2026-12-25T14:00:00Z",
-          "date": "2026-12-25",
-          "time": "14:00",
-          "open": 49769.32,
-          "high": 49887.16,
-          "low": 49126.0,
-          "close": 49463.01,
-          "volume": 2045.72089,
-          "status": "complete"
-        },
-        {
-          "timestamp": "2026-12-25T16:00:00Z",
-          "date": "2026-12-25",
-          "time": "16:00",
-          "open": 49463.0,
-          "high": 49600.0,
-          "low": 49277.2,
-          "close": 49400.0,
-          "volume": 983.92681,
-          "status": "complete"
-        },
-        {
-          "timestamp": "2026-12-25T18:00:00Z",
-          "date": "2026-12-25",
-          "time": "18:00",
-          "open": 49400.0,
-          "high": 49540.29,
-          "low": 49340.1,
-          "close": 49462.01,
-          "volume": 592.17376,
-          "status": "complete"
-        },
-        {
-          "timestamp": "2026-12-25T20:00:00Z",
-          "date": "2026-12-25",
-          "time": "20:00",
-          "open": 49462.0,
-          "high": 50077.82,
-          "low": 49277.1,
-          "close": 49823.55,
-          "volume": 1369.90514,
-          "status": "complete"
-        },
-        {
-          "timestamp": "2026-12-25T22:00:00Z",
-          "date": "2026-12-25",
-          "time": "22:00",
-          "open": 49823.65,
-          "high": 50299.0,
-          "low": 49691.21,
-          "close": 49938.8,
-          "volume": 1723.56765,
+          "open": 49024.12,
+          "high": 49140.53,
+          "low": 48741.45,
+          "close": 49009.94,
+          "volume": 1287.41022,
           "status": "incomplete"
         }
       ],
@@ -75789,7 +75674,11 @@
         "providerUrl": "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&interval=2h&limit=42",
         "interval": "2h",
         "timezone": "UTC",
-        "latestDate": "2026-12-25"
+        "latestDate": "2026-12-26"
+      },
+      "relativeStrengthRating": {
+        "sector": {},
+        "industry": {}
       }
     },
     "COPX": {
