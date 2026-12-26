@@ -1,14 +1,14 @@
 {
   "schemaVersion": "1.0",
   "status": "ok",
-  "refreshMode": "btc-2hourly",
-  "attemptedAt": "2026-12-25T23:53:17Z",
-  "lastCompletedAt": "2026-12-25T23:53:17Z",
-  "lastFullSuccessAt": "2026-12-25T13:33:54Z",
+  "refreshMode": "daily-close",
+  "attemptedAt": "2026-12-26T05:39:24Z",
+  "lastCompletedAt": "2026-12-26T05:39:24Z",
+  "lastFullSuccessAt": "2026-12-26T05:39:24Z",
   "sources": {
     "market": {
       "status": "loaded",
-      "latestDate": "2026-12-25",
+      "latestDate": "2026-12-26",
       "loadedCount": 76,
       "requiredCount": 76,
       "missingCount": 0
