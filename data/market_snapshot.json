@@ -2,7 +2,7 @@
   "metadata": {
     "schemaVersion": "1.0",
     "sourceStatus": "loaded",
-    "fetchedAt": "2026-12-26T05:39:24Z",
+    "fetchedAt": "2026-12-26T05:41:44Z",
     "latestDate": "2026-12-26",
     "requiredCount": 76,
     "loadedCount": 76,
@@ -152,7 +152,23 @@
       ]
     },
     "dailyRefreshDate": "2026-12-24",
-    "dailyRefreshAt": "2026-12-26T05:39:24Z"
+    "dailyRefreshAt": "2026-12-26T05:39:24Z",
+    "btcRefreshAt": "2026-12-26T05:41:44Z",
+    "btcLatestDate": "2026-12-26",
+    "btcIntraday": {
+      "requested": [
+        "SPX",
+        "NDX",
+        "DJI",
+        "RUT",
+        "BTC"
+      ],
+      "loaded": [
+        "BTC"
+      ],
+      "missing": [],
+      "sourceStatus": "loaded"
+    }
   },
   "sources": {
     "equities": {
@@ -75619,14 +75635,14 @@
           "open": 49907.11,
           "high": 50143.45,
           "low": 48741.45,
-          "close": 48999.87,
-          "volume": 5705.31919
+          "close": 48986.32,
+          "volume": 5710.23513
         }
       ],
       "latest": {
         "date": "2026-12-26",
-        "close": 48999.87,
-        "change": -1.8179
+        "close": 48986.32,
+        "change": -1.845
       },
       "latestDate": "2026-12-26",
       "kind": "crypto",
@@ -75664,8 +75680,8 @@
           "open": 49024.12,
           "high": 49140.53,
           "low": 48741.45,
-          "close": 49009.94,
-          "volume": 1287.41022,
+          "close": 48986.32,
+          "volume": 1291.77938,
           "status": "incomplete"
         }
       ],
@@ -75675,10 +75691,6 @@
         "interval": "2h",
         "timezone": "UTC",
         "latestDate": "2026-12-26"
-      },
-      "relativeStrengthRating": {
-        "sector": {},
-        "industry": {}
       }
     },
     "COPX": {
