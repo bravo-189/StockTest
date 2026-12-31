@@ -1,11 +1,11 @@
 {
   "metadata": {
     "sourceStatus": "loaded",
-    "latestDate": "2026-12-29",
+    "latestDate": "2026-12-30",
     "rowCount": 50,
     "isStale": false,
     "ageDays": 1,
-    "fetchedAt": "2026-12-30T14:09:04Z",
+    "fetchedAt": "2026-12-31T02:30:58Z",
     "listName": "Stockbee 50",
     "classificationSource": "StockAnalysis company and ETF profiles",
     "classificationVerifiedCount": 50,
@@ -21,14 +21,22 @@
   "rows": [
     {
       "rank": 1,
-      "ticker": "CSAI",
-      "sector": "Technology",
-      "industry": "Software - Infrastructure",
+      "ticker": "MWG",
+      "sector": "Industrials",
+      "industry": "Rental & Leasing Services",
       "classificationStatus": "verified",
       "classificationSource": "StockAnalysis company profile"
     },
     {
       "rank": 2,
+      "ticker": "SGLY",
+      "sector": "Industrials",
+      "industry": "Integrated Freight & Logistics",
+      "classificationStatus": "verified",
+      "classificationSource": "StockAnalysis company profile"
+    },
+    {
+      "rank": 3,
       "ticker": "JUNS",
       "sector": "Healthcare",
       "industry": "Biotechnology",
@@ -36,39 +44,7 @@
       "classificationSource": "StockAnalysis company profile"
     },
     {
-      "rank": 3,
-      "ticker": "FLD",
-      "sector": "Financials",
-      "industry": "Capital Markets",
-      "classificationStatus": "verified",
-      "classificationSource": "StockAnalysis company profile"
-    },
-    {
       "rank": 4,
-      "ticker": "CRMX",
-      "sector": "Equity",
-      "industry": "Trading--Leveraged Equity",
-      "classificationStatus": "verified",
-      "classificationSource": "StockAnalysis ETF profile"
-    },
-    {
-      "rank": 5,
-      "ticker": "RC",
-      "sector": "Real Estate",
-      "industry": "REIT - Mortgage",
-      "classificationStatus": "verified",
-      "classificationSource": "StockAnalysis company profile"
-    },
-    {
-      "rank": 6,
-      "ticker": "NCT",
-      "sector": "Industrials",
-      "industry": "Marine Shipping",
-      "classificationStatus": "verified",
-      "classificationSource": "StockAnalysis company profile"
-    },
-    {
-      "rank": 7,
       "ticker": "SKIL",
       "sector": "Consumer Staples",
       "industry": "Education & Training Services",
@@ -76,15 +52,15 @@
       "classificationSource": "StockAnalysis company profile"
     },
     {
-      "rank": 8,
-      "ticker": "EHGO",
-      "sector": "Industrials",
-      "industry": "Business Equipment & Supplies",
+      "rank": 5,
+      "ticker": "FLD",
+      "sector": "Financials",
+      "industry": "Capital Markets",
       "classificationStatus": "verified",
       "classificationSource": "StockAnalysis company profile"
     },
     {
-      "rank": 9,
+      "rank": 6,
       "ticker": "XIFR",
       "sector": "Utilities",
       "industry": "Utilities - Renewable",
@@ -92,34 +68,58 @@
       "classificationSource": "StockAnalysis company profile"
     },
     {
+      "rank": 7,
+      "ticker": "KXIN",
+      "sector": "Consumer Discretionary",
+      "industry": "Auto & Truck Dealerships",
+      "classificationStatus": "verified",
+      "classificationSource": "StockAnalysis company profile"
+    },
+    {
+      "rank": 8,
+      "ticker": "NWCL",
+      "sector": "Industrials",
+      "industry": "Specialty Industrial Machinery",
+      "classificationStatus": "verified",
+      "classificationSource": "StockAnalysis company profile"
+    },
+    {
+      "rank": 9,
+      "ticker": "PLAY",
+      "sector": "Consumer Discretionary",
+      "industry": "Leisure",
+      "classificationStatus": "verified",
+      "classificationSource": "StockAnalysis company profile"
+    },
+    {
       "rank": 10,
-      "ticker": "CRML",
-      "sector": "Materials",
-      "industry": "Other Industrial Metals & Mining",
+      "ticker": "EHGO",
+      "sector": "Industrials",
+      "industry": "Business Equipment & Supplies",
       "classificationStatus": "verified",
       "classificationSource": "StockAnalysis company profile"
     },
     {
       "rank": 11,
-      "ticker": "SPWR",
-      "sector": "Technology",
-      "industry": "Solar",
+      "ticker": "RC",
+      "sector": "Real Estate",
+      "industry": "REIT - Mortgage",
       "classificationStatus": "verified",
       "classificationSource": "StockAnalysis company profile"
     },
     {
       "rank": 12,
-      "ticker": "CSBR",
-      "sector": "Healthcare",
-      "industry": "Biotechnology",
+      "ticker": "CYPH",
+      "sector": "Financials",
+      "industry": "Asset Management",
       "classificationStatus": "verified",
       "classificationSource": "StockAnalysis company profile"
     },
     {
       "rank": 13,
-      "ticker": "PLAY",
-      "sector": "Consumer Discretionary",
-      "industry": "Leisure",
+      "ticker": "NCT",
+      "sector": "Industrials",
+      "industry": "Marine Shipping",
       "classificationStatus": "verified",
       "classificationSource": "StockAnalysis company profile"
     },
@@ -133,22 +133,14 @@
     },
     {
       "rank": 15,
-      "ticker": "NFE",
-      "sector": "Energy",
-      "industry": "Oil & Gas Midstream",
+      "ticker": "QMCO",
+      "sector": "Technology",
+      "industry": "Computer Hardware",
       "classificationStatus": "verified",
       "classificationSource": "StockAnalysis company profile"
     },
     {
       "rank": 16,
-      "ticker": "ANUU",
-      "sector": "Equity",
-      "industry": "Trading--Leveraged Equity",
-      "classificationStatus": "verified",
-      "classificationSource": "StockAnalysis ETF profile"
-    },
-    {
-      "rank": 17,
       "ticker": "ANTT",
       "sector": "Equity",
       "industry": "Trading--Leveraged Equity",
@@ -156,8 +148,16 @@
       "classificationSource": "StockAnalysis ETF profile"
     },
     {
+      "rank": 17,
+      "ticker": "ANTC",
+      "sector": "Equity",
+      "industry": "Trading--Leveraged Equity",
+      "classificationStatus": "verified",
+      "classificationSource": "StockAnalysis ETF profile"
+    },
+    {
       "rank": 18,
-      "ticker": "ANTU",
+      "ticker": "ANUU",
       "sector": "Equity",
       "industry": "Trading--Leveraged Equity",
       "classificationStatus": "verified",
@@ -165,7 +165,7 @@
     },
     {
       "rank": 19,
-      "ticker": "ANTC",
+      "ticker": "ANTU",
       "sector": "Equity",
       "industry": "Trading--Leveraged Equity",
       "classificationStatus": "verified",
@@ -181,110 +181,6 @@
     },
     {
       "rank": 21,
-      "ticker": "AGLT",
-      "sector": "Technology",
-      "industry": "Computer Hardware",
-      "classificationStatus": "verified",
-      "classificationSource": "StockAnalysis company profile"
-    },
-    {
-      "rank": 22,
-      "ticker": "QMCO",
-      "sector": "Technology",
-      "industry": "Computer Hardware",
-      "classificationStatus": "verified",
-      "classificationSource": "StockAnalysis company profile"
-    },
-    {
-      "rank": 23,
-      "ticker": "NWCL",
-      "sector": "Industrials",
-      "industry": "Specialty Industrial Machinery",
-      "classificationStatus": "verified",
-      "classificationSource": "StockAnalysis company profile"
-    },
-    {
-      "rank": 24,
-      "ticker": "ALOY",
-      "sector": "Materials",
-      "industry": "Other Industrial Metals & Mining",
-      "classificationStatus": "verified",
-      "classificationSource": "StockAnalysis company profile"
-    },
-    {
-      "rank": 25,
-      "ticker": "UAMY",
-      "sector": "Materials",
-      "industry": "Other Industrial Metals & Mining",
-      "classificationStatus": "verified",
-      "classificationSource": "StockAnalysis company profile"
-    },
-    {
-      "rank": 26,
-      "ticker": "CHPT",
-      "sector": "Consumer Discretionary",
-      "industry": "Specialty Retail",
-      "classificationStatus": "verified",
-      "classificationSource": "StockAnalysis company profile"
-    },
-    {
-      "rank": 27,
-      "ticker": "UTI",
-      "sector": "Consumer Staples",
-      "industry": "Education & Training Services",
-      "classificationStatus": "verified",
-      "classificationSource": "StockAnalysis company profile"
-    },
-    {
-      "rank": 28,
-      "ticker": "BBNX",
-      "sector": "Healthcare",
-      "industry": "Medical Devices",
-      "classificationStatus": "verified",
-      "classificationSource": "StockAnalysis company profile"
-    },
-    {
-      "rank": 29,
-      "ticker": "AVGX",
-      "sector": "Equity",
-      "industry": "Trading--Leveraged Equity",
-      "classificationStatus": "verified",
-      "classificationSource": "StockAnalysis ETF profile"
-    },
-    {
-      "rank": 30,
-      "ticker": "QXL",
-      "sector": "Technology",
-      "industry": "Information Technology Services",
-      "classificationStatus": "verified",
-      "classificationSource": "StockAnalysis company profile"
-    },
-    {
-      "rank": 31,
-      "ticker": "AVL",
-      "sector": "Equity",
-      "industry": "Trading--Leveraged Equity",
-      "classificationStatus": "verified",
-      "classificationSource": "StockAnalysis ETF profile"
-    },
-    {
-      "rank": 32,
-      "ticker": "NLST",
-      "sector": "Technology",
-      "industry": "Electronics & Computer Distribution",
-      "classificationStatus": "verified",
-      "classificationSource": "StockAnalysis company profile"
-    },
-    {
-      "rank": 33,
-      "ticker": "SFIX",
-      "sector": "Consumer Discretionary",
-      "industry": "Apparel Retail",
-      "classificationStatus": "verified",
-      "classificationSource": "StockAnalysis company profile"
-    },
-    {
-      "rank": 34,
       "ticker": "RBRK",
       "sector": "Technology",
       "industry": "Software - Infrastructure",
@@ -292,79 +188,47 @@
       "classificationSource": "StockAnalysis company profile"
     },
     {
-      "rank": 35,
-      "ticker": "MPG",
-      "sector": "Equity",
-      "industry": "Trading--Leveraged Equity",
+      "rank": 22,
+      "ticker": "SPWR",
+      "sector": "Technology",
+      "industry": "Solar",
       "classificationStatus": "verified",
-      "classificationSource": "StockAnalysis ETF profile"
+      "classificationSource": "StockAnalysis company profile"
     },
     {
-      "rank": 36,
-      "ticker": "CWVX",
-      "sector": "Equity",
-      "industry": "Trading--Leveraged Equity",
+      "rank": 23,
+      "ticker": "CRML",
+      "sector": "Materials",
+      "industry": "Other Industrial Metals & Mining",
       "classificationStatus": "verified",
-      "classificationSource": "StockAnalysis ETF profile"
+      "classificationSource": "StockAnalysis company profile"
     },
     {
-      "rank": 37,
-      "ticker": "TLS",
+      "rank": 24,
+      "ticker": "BB",
       "sector": "Technology",
       "industry": "Software - Infrastructure",
       "classificationStatus": "verified",
       "classificationSource": "StockAnalysis company profile"
     },
     {
-      "rank": 38,
-      "ticker": "CRWG",
-      "sector": "Equity",
-      "industry": "Leveraged &amp; Inverse Equity",
-      "classificationStatus": "verified",
-      "classificationSource": "StockAnalysis ETF profile"
-    },
-    {
-      "rank": 39,
-      "ticker": "CRWU",
-      "sector": "Equity",
-      "industry": "Trading--Leveraged Equity",
-      "classificationStatus": "verified",
-      "classificationSource": "StockAnalysis ETF profile"
-    },
-    {
-      "rank": 40,
-      "ticker": "FRVO",
-      "sector": "Utilities",
-      "industry": "Utilities - Renewable",
+      "rank": 25,
+      "ticker": "NTSK",
+      "sector": "Technology",
+      "industry": "Software - Infrastructure",
       "classificationStatus": "verified",
       "classificationSource": "StockAnalysis company profile"
     },
     {
-      "rank": 41,
-      "ticker": "SND",
-      "sector": "Energy",
-      "industry": "Oil & Gas Equipment & Services",
+      "rank": 26,
+      "ticker": "ARQQ",
+      "sector": "Technology",
+      "industry": "Software - Infrastructure",
       "classificationStatus": "verified",
       "classificationSource": "StockAnalysis company profile"
     },
     {
-      "rank": 42,
-      "ticker": "PLTU",
-      "sector": "Equity",
-      "industry": "Leveraged &amp; Inverse Equity",
-      "classificationStatus": "verified",
-      "classificationSource": "StockAnalysis ETF profile"
-    },
-    {
-      "rank": 43,
-      "ticker": "CARS",
-      "sector": "Communication Services",
-      "industry": "Internet Content & Information",
-      "classificationStatus": "verified",
-      "classificationSource": "StockAnalysis company profile"
-    },
-    {
-      "rank": 44,
+      "rank": 27,
       "ticker": "RPD",
       "sector": "Technology",
       "industry": "Software - Infrastructure",
@@ -372,15 +236,39 @@
       "classificationSource": "StockAnalysis company profile"
     },
     {
-      "rank": 45,
-      "ticker": "GFUZ",
-      "sector": "Industrials",
-      "industry": "Specialty Industrial Machinery",
+      "rank": 28,
+      "ticker": "NLST",
+      "sector": "Technology",
+      "industry": "Electronics & Computer Distribution",
       "classificationStatus": "verified",
       "classificationSource": "StockAnalysis company profile"
     },
     {
-      "rank": 46,
+      "rank": 29,
+      "ticker": "S",
+      "sector": "Technology",
+      "industry": "Software - Infrastructure",
+      "classificationStatus": "verified",
+      "classificationSource": "StockAnalysis company profile"
+    },
+    {
+      "rank": 30,
+      "ticker": "ZCSH",
+      "sector": "Currency",
+      "industry": "Digital Assets",
+      "classificationStatus": "verified",
+      "classificationSource": "Grayscale / SEC Zcash ETF prospectus"
+    },
+    {
+      "rank": 31,
+      "ticker": "PLTU",
+      "sector": "Equity",
+      "industry": "Leveraged &amp; Inverse Equity",
+      "classificationStatus": "verified",
+      "classificationSource": "StockAnalysis ETF profile"
+    },
+    {
+      "rank": 32,
       "ticker": "ATEN",
       "sector": "Technology",
       "industry": "Software - Infrastructure",
@@ -388,7 +276,55 @@
       "classificationSource": "StockAnalysis company profile"
     },
     {
-      "rank": 47,
+      "rank": 33,
+      "ticker": "TLS",
+      "sector": "Technology",
+      "industry": "Software - Infrastructure",
+      "classificationStatus": "verified",
+      "classificationSource": "StockAnalysis company profile"
+    },
+    {
+      "rank": 34,
+      "ticker": "ALOY",
+      "sector": "Materials",
+      "industry": "Other Industrial Metals & Mining",
+      "classificationStatus": "verified",
+      "classificationSource": "StockAnalysis company profile"
+    },
+    {
+      "rank": 35,
+      "ticker": "FTNT",
+      "sector": "Technology",
+      "industry": "Software - Infrastructure",
+      "classificationStatus": "verified",
+      "classificationSource": "StockAnalysis company profile"
+    },
+    {
+      "rank": 36,
+      "ticker": "IQMX",
+      "sector": "Technology",
+      "industry": "Computer Hardware",
+      "classificationStatus": "verified",
+      "classificationSource": "StockAnalysis company profile"
+    },
+    {
+      "rank": 37,
+      "ticker": "GFUZ",
+      "sector": "Industrials",
+      "industry": "Specialty Industrial Machinery",
+      "classificationStatus": "verified",
+      "classificationSource": "StockAnalysis company profile"
+    },
+    {
+      "rank": 38,
+      "ticker": "RDWR",
+      "sector": "Technology",
+      "industry": "Software - Infrastructure",
+      "classificationStatus": "verified",
+      "classificationSource": "StockAnalysis company profile"
+    },
+    {
+      "rank": 39,
       "ticker": "FBYD",
       "sector": "Industrials",
       "industry": "Conglomerates",
@@ -396,7 +332,79 @@
       "classificationSource": "StockAnalysis company profile"
     },
     {
+      "rank": 40,
+      "ticker": "PTIR",
+      "sector": "Equity",
+      "industry": "Trading--Leveraged Equity",
+      "classificationStatus": "verified",
+      "classificationSource": "StockAnalysis ETF profile"
+    },
+    {
+      "rank": 41,
+      "ticker": "BBNX",
+      "sector": "Healthcare",
+      "industry": "Medical Devices",
+      "classificationStatus": "verified",
+      "classificationSource": "StockAnalysis company profile"
+    },
+    {
+      "rank": 42,
+      "ticker": "WOLF",
+      "sector": "Technology",
+      "industry": "Semiconductors",
+      "classificationStatus": "verified",
+      "classificationSource": "StockAnalysis company profile"
+    },
+    {
+      "rank": 43,
+      "ticker": "ANT",
+      "sector": "Technology",
+      "industry": "Software - Infrastructure",
+      "classificationStatus": "verified",
+      "classificationSource": "StockAnalysis company profile"
+    },
+    {
+      "rank": 44,
+      "ticker": "AVGX",
+      "sector": "Equity",
+      "industry": "Trading--Leveraged Equity",
+      "classificationStatus": "verified",
+      "classificationSource": "StockAnalysis ETF profile"
+    },
+    {
+      "rank": 45,
+      "ticker": "CHPT",
+      "sector": "Consumer Discretionary",
+      "industry": "Specialty Retail",
+      "classificationStatus": "verified",
+      "classificationSource": "StockAnalysis company profile"
+    },
+    {
+      "rank": 46,
+      "ticker": "CARS",
+      "sector": "Communication Services",
+      "industry": "Internet Content & Information",
+      "classificationStatus": "verified",
+      "classificationSource": "StockAnalysis company profile"
+    },
+    {
+      "rank": 47,
+      "ticker": "AGLT",
+      "sector": "Technology",
+      "industry": "Computer Hardware",
+      "classificationStatus": "verified",
+      "classificationSource": "StockAnalysis company profile"
+    },
+    {
       "rank": 48,
+      "ticker": "AVL",
+      "sector": "Equity",
+      "industry": "Trading--Leveraged Equity",
+      "classificationStatus": "verified",
+      "classificationSource": "StockAnalysis ETF profile"
+    },
+    {
+      "rank": 49,
       "ticker": "RFIL",
       "sector": "Industrials",
       "industry": "Electrical Equipment & Parts",
@@ -404,18 +412,10 @@
       "classificationSource": "StockAnalysis company profile"
     },
     {
-      "rank": 49,
-      "ticker": "MOD",
-      "sector": "Industrials",
-      "industry": "Building Products & Equipment",
-      "classificationStatus": "verified",
-      "classificationSource": "StockAnalysis company profile"
-    },
-    {
       "rank": 50,
-      "ticker": "ALM",
-      "sector": "Materials",
-      "industry": "Other Industrial Metals & Mining",
+      "ticker": "EAF",
+      "sector": "Industrials",
+      "industry": "Electrical Equipment & Parts",
       "classificationStatus": "verified",
       "classificationSource": "StockAnalysis company profile"
     }
