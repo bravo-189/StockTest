@@ -2,7 +2,7 @@
   "metadata": {
     "schemaVersion": "1.0",
     "sourceStatus": "loaded",
-    "fetchedAt": "2026-12-31T02:30:58Z",
+    "fetchedAt": "2026-12-31T06:01:02Z",
     "latestDate": "2026-12-31",
     "requiredCount": 76,
     "loadedCount": 76,
@@ -152,7 +152,23 @@
       ]
     },
     "dailyRefreshDate": "2026-12-30",
-    "dailyRefreshAt": "2026-12-31T02:30:58Z"
+    "dailyRefreshAt": "2026-12-31T02:30:58Z",
+    "btcRefreshAt": "2026-12-31T06:01:02Z",
+    "btcLatestDate": "2026-12-31",
+    "btcIntraday": {
+      "requested": [
+        "SPX",
+        "NDX",
+        "DJI",
+        "RUT",
+        "BTC"
+      ],
+      "loaded": [
+        "BTC"
+      ],
+      "missing": [],
+      "sourceStatus": "loaded"
+    }
   },
   "sources": {
     "equities": {
@@ -77203,14 +77219,14 @@
           "open": 49999.99,
           "high": 51691.63,
           "low": 49952.13,
-          "close": 50988.79,
-          "volume": 6913.0897
+          "close": 51413.1,
+          "volume": 9745.25219
         }
       ],
       "latest": {
         "date": "2026-12-31",
-        "close": 50988.79,
-        "change": 1.9776
+        "close": 51413.1,
+        "change": 2.8262
       },
       "latestDate": "2026-12-31",
       "kind": "crypto",
@@ -77235,10 +77251,32 @@
           "date": "2026-12-31",
           "time": "02:00",
           "open": 50855.0,
-          "high": 51076.6,
+          "high": 51190.85,
           "low": 50671.5,
-          "close": 50996.7,
-          "volume": 598.87482,
+          "close": 51128.1,
+          "volume": 1721.71817,
+          "status": "complete"
+        },
+        {
+          "timestamp": "2026-12-31T04:00:00Z",
+          "date": "2026-12-31",
+          "time": "04:00",
+          "open": 51128.11,
+          "high": 51475.19,
+          "low": 51100.8,
+          "close": 51418.08,
+          "volume": 1694.67983,
+          "status": "complete"
+        },
+        {
+          "timestamp": "2026-12-31T06:00:00Z",
+          "date": "2026-12-31",
+          "time": "06:00",
+          "open": 51419.23,
+          "high": 51440.97,
+          "low": 51405.1,
+          "close": 51413.1,
+          "volume": 12.93047,
           "status": "incomplete"
         }
       ],
@@ -77248,10 +77286,6 @@
         "interval": "2h",
         "timezone": "UTC",
         "latestDate": "2026-12-31"
-      },
-      "relativeStrengthRating": {
-        "sector": {},
-        "industry": {}
       }
     },
     "COPX": {
