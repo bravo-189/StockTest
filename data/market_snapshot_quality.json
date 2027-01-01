@@ -56,9 +56,9 @@
     "BTC": {
       "interval": "2h",
       "latestDate": "2027-01-01",
-      "barCount": 7,
+      "barCount": 11,
       "firstTimestamp": "2027-01-01T00:00:00Z",
-      "lastTimestamp": "2027-01-01T12:00:00Z",
+      "lastTimestamp": "2027-01-01T20:00:00Z",
       "incompleteCount": 1
     }
   },
